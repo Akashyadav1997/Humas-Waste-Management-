@@ -1,0 +1,68 @@
+{
+  "scope": "The Living Cycle /waste-cycle",
+  "status": "Concept artwork and licensed illustrative stock. No imagery represents HWAEM operations. Company-specific photography remains a future replacement.",
+  "assets": [
+    {
+      "file": "ecosystem-overview.webp",
+      "type": "AI-generated architectural concept illustration",
+      "tool": "Built-in image_gen.imagegen",
+      "promptFile": "ecosystem-overview.prompt.txt",
+      "dimensions": "1536 × 1024",
+      "status": "Final concept illustration; not documentary photography"
+    },
+    {
+      "file": "kitchen-waste.webp",
+      "source": "https://www.pexels.com/photo/7262910/",
+      "license": "https://www.pexels.com/license/",
+      "status": "Licensed stock placeholder; location is not verified as India",
+      "replacementBrief": "Documentary photograph of an Indian home kitchen: vegetable preparation, fruit peels and a separate organic waste container. Natural daylight, landscape, at least 1920px wide, no visible logos."
+    },
+    {
+      "file": "waste-segregation.webp",
+      "source": "https://www.pexels.com/photo/6591432/",
+      "author": "cottonbro studio",
+      "license": "https://www.pexels.com/license/",
+      "status": "Licensed stock placeholder showing plastic separation. Three proposed bin categories are separately illustrated in the interactive UI, not claimed to be in this photo.",
+      "replacementBrief": "Real Indian sorting station with green, blue and red wheeled bins, clean source-segregated materials and an optional conveyor. Avoid incompatible labels or logos."
+    },
+    {
+      "file": "biogas-facility.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Biogasanlage_mit_Kompostierung.jpg",
+      "title": "Biogasanlage mit Kompostierung",
+      "author": "Thzorro77",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "adaptation": "WebP conversion and responsive CSS crop; adapted image remains CC BY-SA 4.0. Attribution and license links are displayed on the page.",
+      "status": "Real reference facility in Sundern, Germany, explicitly labelled on page",
+      "replacementBrief": "Approved HWAEM facility photograph when available, or an Indian digester installation with documented permission and accurate site credit."
+    },
+    {
+      "file": "renewable-energy.webp",
+      "source": "https://www.pexels.com/photo/3722212/",
+      "author": "Magda Ehlers",
+      "license": "https://www.pexels.com/license/",
+      "status": "Real gas stove photograph, illustrative application only. Fuel is not verified as biogas.",
+      "replacementBrief": "Documented biogas-powered cooking burner or on-site generation equipment."
+    },
+    {
+      "file": "organic-compost.webp",
+      "source": "https://www.pexels.com/photo/7728884/",
+      "author": "Greta Hoffman",
+      "license": "https://www.pexels.com/license/",
+      "status": "Real soil-handling photograph; not a photograph of digestate or HWAEM fertilizer",
+      "replacementBrief": "Macro photograph of appropriately treated and tested digestate fertilizer, hands and natural soil texture."
+    },
+    {
+      "file": "farmers-agriculture.webp",
+      "source": "https://www.pexels.com/photo/13790415/",
+      "author": "Mohan Nannapaneni",
+      "license": "https://www.pexels.com/license/",
+      "location": "Amaravati, Andhra Pradesh, India",
+      "status": "Licensed Indian documentary stock, not a HWAEM partner or testimonial"
+    },
+    {
+      "component": "components/waste-cycle/impact-dashboard.tsx",
+      "type": "React UI with accessible SVG charts",
+      "status": "Illustrative sample data. Never operational metrics. CSV export carries the same disclosure."
+    }
+  ]
+}

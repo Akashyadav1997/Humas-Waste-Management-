@@ -29,7 +29,7 @@ export const site = {
     { label: "Home", href: "/" },
     { label: "About", href: "/about" },
     { label: "Our Project", href: "/project" },
-    { label: "How It Works", href: "/process" },
+    { label: "The Waste Cycle", href: "/waste-cycle" },
     { label: "Partners", href: "/partners" },
     { label: "Contact", href: "/contact" },
   ],

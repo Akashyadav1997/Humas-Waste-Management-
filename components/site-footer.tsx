@@ -17,6 +17,7 @@ export function SiteFooter() {
               <Link href="/about">About us</Link>
               <Link href="/project">Our project</Link>
               <Link href="/process">How it works</Link>
+              <Link href="/waste-cycle">The Waste Cycle</Link>
             </div>
           </div>
           <div>

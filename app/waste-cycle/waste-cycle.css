@@ -1,0 +1,358 @@
+.living-cycle { --cycle-header: 85px; color: var(--forest); background: var(--cream); }
+.living-cycle em { font-family: var(--font-serif), Georgia, serif; font-weight: 400; color: var(--green); }
+.living-cycle .button { font-size: 14px; padding: 15px 22px; }
+.cycle-eyebrow { font-size: 12px; font-weight: 750; letter-spacing: .15em; text-transform: uppercase; }
+.cycle-eyebrow > span { padding-inline: 8px; opacity: .45; }
+.cycle-hero { position: relative; min-height: min(760px, calc(100svh - var(--cycle-header))); padding: 60px max(5.2vw, calc((100vw - 1440px) / 2)); display: flex; align-items: center; isolation: isolate; overflow: hidden; }
+.cycle-hero-copy { width: 32%; position: relative; z-index: 2; padding-bottom: 32px; }
+.cycle-hero h1 { font-size: clamp(48px, 5.25vw, 82px); line-height: 1.02; letter-spacing: -.065em; margin: 24px 0 24px; font-weight: 700; }
+.cycle-hero h1 em { white-space: nowrap; font-size: 1.08em; letter-spacing: -.055em; }
+.cycle-hero-accent { font-size: 18px; font-weight: 650; margin-bottom: 10px; }
+.cycle-hero-description { max-width: 330px; color: var(--muted); font-size: 16px; line-height: 1.7; }
+.cycle-hero-actions { display: flex; align-items: center; gap: 25px; margin-top: 26px; }
+.cycle-text-link { font-size: 14px; font-weight: 650; text-decoration: underline; text-underline-offset: 6px; white-space: nowrap; }
+.cycle-hero-invitation { display: flex; align-items: center; gap: 10px; margin-top: 34px; font-size: 12px; color: var(--muted); }
+.cycle-hero-art { width: 72%; position: absolute; right: 0; top: 50%; transform: translateY(-51%); z-index: -1; transform-origin: 65% 40%; }
+.cycle-ecosystem { position: relative; width: 100%; }
+.cycle-ecosystem-image { width: 100%; height: auto; mix-blend-mode: multiply; mask-image: linear-gradient(90deg, transparent, black 5%, black 96%, transparent); }
+.cycle-pathways { position: absolute; inset: 0; width: 100%; height: 100%; color: #fffef0; filter: drop-shadow(0 1px 3px #17342670); pointer-events: none; }
+.cycle-pathways path { stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 7 7; animation: cycle-flow 16s linear infinite; }
+.cycle-pathways marker path { stroke: none; animation: none; }
+.cycle-pathways .cycle-data-path { color: #d3e9a2; stroke-width: 1.3; opacity: .65; stroke-dasharray: 2 8; animation-duration: 25s; }
+@keyframes cycle-flow { to { stroke-dashoffset: -140; } }
+.cycle-hotspot { position: absolute; transform: translate(-50%, -50%); display: flex; align-items: center; gap: 9px; background: var(--cream); color: var(--forestdeep); border: 1px solid #fffdf2; box-shadow: 0 3px 16px #0b2b2026; padding: 9px 12px; border-radius: 9px; transition: transform .2s, background .2s; min-height: 44px; }
+.cycle-hotspot:hover, .cycle-hotspot:focus-visible { transform: translate(-50%, -55%); background: #fffefb; z-index: 3; }
+.cycle-hotspot::after { content: ''; position: absolute; top: 100%; left: 50%; height: 20px; width: 1px; background: #f5f4ed; }
+.cycle-hotspot-number { font-size: 21px; font-weight: 750; letter-spacing: -.04em; }
+.cycle-hotspot-label { font-size: 13px; line-height: 1.15; font-weight: 650; }
+.cycle-hotspot small { display: block; font-size: 10px; font-weight: 400; margin-top: 3px; white-space: nowrap; }
+.cycle-art-caption { position: absolute; right: 7%; bottom: 1%; font-size: 10px; color: #52674e; letter-spacing: .035em; }
+.cycle-hero-bottom { position: absolute; bottom: 0; left: 5.2%; right: 5.2%; border-top: 1px solid var(--line); padding: 20px 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; font-size: 12px; color: var(--muted); }
+.cycle-hero-bottom > span:first-child { font-size: 10px; letter-spacing: .15em; font-weight: 700; color: var(--forest); }
+.cycle-hero-bottom a { text-decoration: underline; text-underline-offset: 4px; }
+.cycle-rail { position: fixed; z-index: 35; left: 17px; top: 50%; transform: translate(-90px, -42%); background: var(--forestdeep); color: var(--cream); border-radius: 32px; width: 51px; padding: 12px 5px; display: flex; flex-direction: column; align-items: center; gap: 10px; opacity: 0; transition: transform .3s, opacity .3s; box-shadow: 0 4px 20px #0b2b2010; }
+.cycle-rail.is-visible { transform: translate(0, -42%); opacity: 1; }
+.cycle-rail a { display: flex; justify-content: center; align-items: center; width: 40px; height: 40px; border-radius: 50%; font-size: 13px; position: relative; }
+.cycle-rail a[aria-current] { background: #315e41; color: var(--lime); }
+.cycle-rail a:not(:last-child):not(:first-child)::after { content: ''; position: absolute; width: 1px; height: 8px; background: #8bac8766; top: 41px; }
+.cycle-rail .cycle-rail-home { color: var(--lime); margin-bottom: 2px; }
+.cycle-rail-tooltip { position: absolute; left: 50px; background: var(--forestdeep); padding: 9px 13px; border-radius: 5px; white-space: nowrap; opacity: 0; pointer-events: none; }
+.cycle-rail a:hover .cycle-rail-tooltip, .cycle-rail a:focus-visible .cycle-rail-tooltip { opacity: 1; }
+.cycle-rail a:focus-visible { outline-color: var(--lime); }
+.cycle-journey { position: relative; }
+.cycle-chapter-anchor { position: absolute; left: 0; width: 1px; height: 1px; scroll-margin-top: 85px; pointer-events: none; }
+.cycle-stage { position: relative; }
+.cycle-scene { position: relative; min-height: 760px; overflow: hidden; background: var(--cream); scroll-margin-top: 101px; }
+.is-cinematic .cycle-stage { position: sticky; top: var(--cycle-header); height: calc(100svh - var(--cycle-header)); min-height: 0; overflow: hidden; }
+.is-cinematic .cycle-scene { position: absolute; inset: 0; height: 100%; min-height: 0; }
+.cycle-photo-frame { position: absolute; inset: 0; overflow: hidden; }
+.cycle-scene-photo { object-fit: cover; filter: saturate(.85); }
+.cycle-scene-content { position: relative; z-index: 2; display: flex; align-items: center; min-height: inherit; height: 100%; padding: 60px 7.5% 85px 10.5%; }
+.cycle-chapter-copy { width: 43%; max-width: 560px; position: relative; }
+.cycle-chapter-copy h2 { font-size: clamp(34px, 3.8vw, 58px); line-height: 1.06; letter-spacing: -.055em; margin-top: 24px; font-weight: 650; }
+.cycle-chapter-copy h2 em { display: block; font-size: .84em; line-height: 1.12; margin-top: 10px; letter-spacing: -.035em; }
+.cycle-chapter-description { font-size: 16px; line-height: 1.8; margin-top: 23px; max-width: 390px; }
+.cycle-giant-number { position: absolute; left: 7.5%; top: 0; color: #123d2c07; font-size: clamp(180px, 24vw, 370px); line-height: 1; font-weight: 700; letter-spacing: -.09em; z-index: 1; pointer-events: none; }
+.cycle-scene-footer { position: absolute; bottom: 28px; left: 10.5%; right: 5.5%; z-index: 3; display: flex; justify-content: space-between; gap: 20px; font-size: 12px; }
+.cycle-scene-footer > span:last-child { font-size: 15px; letter-spacing: .08em; }
+.cycle-scene-footer i { opacity: .45; font-style: normal; }
+.cycle-scene--kitchen-waste .cycle-photo-frame { left: 44%; border-radius: 42% 0 0 0; }
+.cycle-scene--kitchen-waste .cycle-scene-content { pointer-events: none; }
+.cycle-scene--kitchen-waste .cycle-chapter-copy { width: 39%; }
+.cycle-scene--kitchen-waste .cycle-chapter-description { max-width: 330px; }
+.cycle-scene--kitchen-waste .cycle-scene-footer > span:last-child { color: white; }
+.cycle-chapter-detail { margin-top: 30px; border-top: 1px solid var(--line); padding-top: 22px; display: flex; gap: 14px; align-items: center; font-size: 13px; line-height: 1.5; width: 85%; }
+.cycle-chapter-detail svg { color: var(--green); }
+.cycle-scene--segregation { background: #e9eee3; }
+.cycle-scene--segregation .cycle-photo-frame { left: 72%; opacity: .2; }
+.cycle-scene--segregation .cycle-photo-frame::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #e9eee3, transparent); }
+.cycle-scene--segregation .cycle-scene-content { gap: 7%; }
+.cycle-scene--segregation .cycle-chapter-copy { width: 39%; }
+.cycle-tech-options { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 24px; font-size: 12px; }
+.cycle-tech-options > span { display: flex; gap: 6px; align-items: center; }
+.cycle-tech-options > small { width: 100%; color: var(--muted); font-size: 11px; }
+.cycle-sorter { width: 54%; max-width: 640px; padding: 26px; background: #fffef9; border: 1px solid #d1dcca; box-shadow: 0 20px 70px #123d2c0c; border-radius: 12px; }
+.cycle-demo-header { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; font-weight: 650; }
+.cycle-demo-badge { font-size: 10px; border: 1px solid #b9c9b1; border-radius: 20px; padding: 5px 9px; font-weight: 500; white-space: nowrap; }
+.cycle-demo-header .cycle-demo-badge { margin-left: auto; }
+.cycle-item-options { display: flex; gap: 7px; margin-top: 23px; }
+.cycle-item-options button { background: #f3f5ee; border: 1px solid transparent; color: var(--forest); border-radius: 5px; padding: 10px 9px; flex: 1; font-size: 11px; display: flex; align-items: center; justify-content: center; gap: 5px; cursor: pointer; }
+.cycle-item-options button[aria-pressed=true] { border-color: var(--green); background: #e7eedc; }
+.cycle-scan-area { display: flex; align-items: center; justify-content: center; gap: 22px; padding: 25px 0 12px; min-height: 111px; }
+.cycle-scan-object { color: #aa8537; position: relative; padding: 13px; }
+.cycle-scan-object.blue { color: #36768d; }
+.cycle-scan-object.red { color: #8e4d42; }
+.cycle-scan-object i { width: 11px; height: 11px; position: absolute; border-color: var(--green); border-style: solid; }
+.cycle-scan-object i:nth-of-type(1) { left: 0; top: 0; border-width: 1px 0 0 1px; }
+.cycle-scan-object i:nth-of-type(2) { right: 0; top: 0; border-width: 1px 1px 0 0; }
+.cycle-scan-object i:nth-of-type(3) { right: 0; bottom: 0; border-width: 0 1px 1px 0; }
+.cycle-scan-object i:nth-of-type(4) { left: 0; bottom: 0; border-width: 0 0 1px 1px; }
+.is-scanning .cycle-scan-object::after { content: ''; position: absolute; left: 0; right: 0; height: 1px; background: var(--green); top: 15%; animation: cycle-scan .6s ease-in-out infinite alternate; }
+@keyframes cycle-scan { to { top: 85%; } }
+.cycle-scan-result { font-size: 12px; display: flex; align-items: center; gap: 7px; flex-wrap: wrap; max-width: 165px; }
+.cycle-scan-result strong { font-size: 13px; display: block; width: 100%; padding-left: 24px; }
+.cycle-bins { display: flex; justify-content: space-around; gap: 22px; padding: 0 10px; }
+.cycle-bin-wrap { --bin: #3c6a40; --bin-dark: #214e2c; width: 30%; text-align: center; }
+.cycle-bin-wrap.blue { --bin: #3c6e94; --bin-dark: #244762; }
+.cycle-bin-wrap.red { --bin: #a45247; --bin-dark: #773b34; }
+.cycle-bin-path { height: 25px; width: 2px; margin: 0 auto 9px; background: #d9e2d3; }
+.is-selected .cycle-bin-path { background: var(--bin); }
+.cycle-bin { position: relative; display: flex; align-items: center; flex-direction: column; justify-content: center; height: 145px; margin: 12px 0 18px; border-radius: 4px 4px 14px 14px; color: #fffef6; background: linear-gradient(90deg, var(--bin-dark), var(--bin) 18%, var(--bin) 75%, var(--bin-dark)); border: 1px solid var(--bin-dark); box-shadow: inset 4px 0 0 #ffffff0b, inset -4px 0 0 #0000000d, 0 7px 9px #123d2c15; transform: perspective(400px) rotateX(-3deg); opacity: 1; transition: transform .3s; }
+.is-selected .cycle-bin { opacity: 1; transform: translateY(-4px); }
+.cycle-bin-lid { position: absolute; top: -9px; left: -7px; right: -7px; height: 13px; background: var(--bin); border-radius: 4px; border: 1px solid var(--bin-dark); box-shadow: 0 3px 2px #0003, inset 0 3px 0 #ffffff15; }
+.cycle-bin-lid::before { content: ''; position: absolute; top: -6px; left: 17%; right: 17%; height: 6px; border: 2px solid var(--bin-dark); border-radius: 3px 3px 0 0; }
+.cycle-bin strong { font-size: 14px; margin-top: 10px; font-weight: 650; }
+.cycle-bin > span { font-size: 10px; margin-top: 3px; }
+.cycle-bin-wheel::before, .cycle-bin-wheel::after { content: ''; position: absolute; width: 11px; height: 17px; bottom: -8px; background: #28352c; border: 2px solid #4d574e; border-radius: 4px; }
+.cycle-bin-wheel::before { left: 4px; }.cycle-bin-wheel::after { right: 4px; }
+.cycle-bin-match { display: flex; gap: 3px; justify-content: center; align-items: center; font-size: 10px; color: var(--muted); min-height: 15px; }
+.is-selected .cycle-bin-match { font-weight: 700; color: var(--bin-dark); }
+.cycle-sort-note { font-size: 12px; line-height: 1.5; margin: 20px 0 12px; min-height: 36px; }
+.cycle-demo-disclaimer { font-size: 10px; line-height: 1.5; color: var(--muted); border-top: 1px solid var(--line); padding-top: 10px; }
+.cycle-scene--biogas { color: #fffef4; background: var(--forestdeep); }
+.cycle-scene--biogas .cycle-photo-frame::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #09251af5, #09251ad9 35%, #09251a22 78%), linear-gradient(0deg, #09251acc, transparent 25%); }
+.cycle-scene--biogas .cycle-scene-photo { object-position: 68% center; }
+.cycle-scene--biogas .cycle-chapter-copy { width: 47%; }
+.cycle-scene--biogas em, .cycle-scene--renewable-energy em, .cycle-scene--farmers em { color: var(--lime); }
+.cycle-scene--biogas .cycle-giant-number, .cycle-scene--renewable-energy .cycle-giant-number, .cycle-scene--farmers .cycle-giant-number { color: #f5f4ed09; }
+.cycle-digestion { margin-top: 25px; max-width: 390px; font-size: 12px; color: #d3e9c8; }
+.cycle-digestion-input { display: flex; gap: 10px; align-items: center; }
+.cycle-digestion-input > strong { border: 1px solid #d3e9a250; padding: 9px 10px; border-radius: 4px; font-weight: 500; }
+.cycle-digestion > svg { width: 100%; height: 40px; }
+.cycle-digestion-outputs { display: grid; grid-template-columns: 1fr 1fr; text-align: center; gap: 25px; }
+.cycle-digestion-outputs > div { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.cycle-digestion-outputs span { font-size: 11px; opacity: .8; }
+.cycle-photo-credit { position: absolute; bottom: 9px; right: 5.5%; font-size: 9px; color: #fffdf0b3; z-index: 3; }
+.cycle-scene--renewable-energy { background: #101b16; color: #fffef4; }
+.cycle-scene--renewable-energy .cycle-photo-frame { left: 28%; }
+.cycle-scene--renewable-energy .cycle-photo-frame::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #101b16, #101b16aa 25%, #101b1600 70%), linear-gradient(0deg, #101b16aa, transparent 35%); }
+.cycle-scene--renewable-energy .cycle-chapter-copy { width: 49%; }
+.cycle-energy-uses { display: flex; gap: 24px; margin-top: 35px; }
+.cycle-energy-uses > span { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; font-size: 12px; }
+.cycle-energy-uses svg { width: 22px; color: var(--lime); stroke-width: 1.4; }
+.cycle-scene--organic-compost { background: #eae7db; }
+.cycle-scene--organic-compost .cycle-photo-frame { left: 0; right: 42%; border-radius: 0 0 160px 0; }
+.cycle-scene--organic-compost .cycle-scene-content { justify-content: flex-end; padding-right: 6%; }
+.cycle-scene--organic-compost .cycle-chapter-copy { width: 40%; }
+.cycle-scene--organic-compost .cycle-giant-number { left: 61%; }
+.cycle-scene--organic-compost .cycle-scene-footer > span:first-child { color: white; text-shadow: 0 1px 5px #0008; }
+.cycle-soil-note { margin-top: 30px; border-top: 1px solid #123d2c25; padding-top: 22px; }
+.cycle-soil-note > span { font-size: 10px; letter-spacing: .12em; }
+.cycle-soil-note > p { font-family: var(--font-serif), Georgia, serif; font-size: 24px; margin-top: 7px; }
+.cycle-scene--farmers { background: var(--forestdeep); color: #fffef4; }
+.cycle-scene--farmers .cycle-photo-frame::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #102b23d9, #102b2370 46%, #102b2310 75%), linear-gradient(0deg, #102b23bb, transparent 45%); }
+.cycle-scene--farmers .cycle-scene-photo { object-position: 65% 40%; }
+.cycle-scene--farmers .cycle-scene-content { align-items: flex-end; padding-bottom: 115px; }
+.cycle-scene--farmers .cycle-chapter-copy { width: 60%; max-width: 640px; }
+.cycle-scene--farmers .cycle-chapter-description { max-width: 440px; }
+.cycle-back-link { display: flex; gap: 9px; align-items: center; font-size: 12px; color: var(--lime); margin-top: 24px; text-decoration: underline; text-underline-offset: 4px; }
+.cycle-scene--reports { background: #e8ede1; }
+.cycle-scene--reports .cycle-scene-content { gap: 5%; padding-right: 4.5%; }
+.cycle-scene--reports .cycle-chapter-copy { width: 35%; }
+.cycle-scene--reports .cycle-chapter-copy h2 { font-size: clamp(34px, 3.45vw, 52px); }
+.cycle-dashboard { background: #123d2c; color: #f0f3e7; border: 1px solid #416548; border-radius: 11px; padding: 25px; width: 61%; max-width: 760px; box-shadow: 0 35px 75px #133d2c26; }
+.cycle-dashboard-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-bottom: 18px; border-bottom: 1px solid #fff2; font-size: 11px; }
+.cycle-dashboard-top > span:first-child { display: flex; gap: 6px; align-items: center; }
+.cycle-dashboard-top strong { font-size: 16px; letter-spacing: -.06em; }
+.cycle-dashboard .cycle-demo-badge { border-color: #a0b39666; color: var(--lime); }
+.cycle-dashboard-top svg { color: var(--lime); margin-right: 5px; }
+.cycle-dashboard-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 24px 0 22px; }
+.cycle-dashboard-heading p { font-size: 9px; letter-spacing: .12em; color: #b4cba9; margin-bottom: 6px; }
+.cycle-dashboard-heading h3 { font-size: 20px; font-weight: 500; letter-spacing: -.03em; }
+.cycle-period { display: flex; padding: 3px; border: 1px solid #fff3; border-radius: 5px; }
+.cycle-period button { background: transparent; border: none; color: #c7d5bf; font-size: 10px; padding: 7px 8px; cursor: pointer; border-radius: 3px; }
+.cycle-period button[aria-pressed=true] { background: var(--lime); color: var(--forest); }
+.cycle-dashboard-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: #ffffff16; border: 1px solid #ffffff16; border-radius: 5px; overflow: hidden; }
+.cycle-dashboard-metrics > div { background: #1b4432; padding: 15px 12px; }
+.cycle-dashboard-metrics svg { color: #b7cda6; margin-bottom: 10px; }
+.cycle-dashboard-metrics span { font-size: 10px; display: block; color: #c7d7c3; min-height: 24px; }
+.cycle-dashboard-metrics strong { font-size: 27px; font-weight: 500; letter-spacing: -.04em; line-height: 1.3; display: block; }
+.cycle-dashboard-metrics small { font-size: 10px; font-weight: 400; margin-left: 5px; color: #c7d7c3; letter-spacing: 0; }
+.cycle-charts { display: grid; grid-template-columns: 1.7fr 1fr; gap: 25px; margin-top: 25px; }
+.cycle-chart-heading { display: flex; flex-direction: column; gap: 5px; }
+.cycle-chart-heading strong, .cycle-ring-panel > strong { font-size: 12px; font-weight: 500; }
+.cycle-chart-heading > span { font-size: 9px; color: #b4cba9; }
+.cycle-bar-panel > svg { display: block; width: 100%; margin-top: 5px; color: #b6c9af; }
+.cycle-ring-panel { text-align: center; border-left: 1px solid #fff2; }
+.cycle-ring { position: relative; width: 100px; margin: 10px auto 0; }
+.cycle-ring svg { width: 100%; }
+.cycle-ring > span { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 24px; font-weight: 500; }
+.cycle-ring small { font-size: 11px; }
+.cycle-ring-panel > span { font-size: 9px; color: #b4cba9; }
+.cycle-dashboard-bottom { border-top: 1px solid #fff2; padding-top: 16px; margin-top: 18px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.cycle-dashboard-bottom > span { font-size: 9px; color: #b4cba9; }
+.cycle-dashboard-bottom button { display: flex; align-items: center; gap: 5px; padding: 6px 0; background: none; color: #d3e9a2; border: 0; font-size: 10px; cursor: pointer; }
+.cycle-dashboard :focus-visible { outline-color: var(--lime); }
+.cycle-closure { background: var(--forestdeep); color: #fffef4; position: relative; min-height: 580px; display: flex; align-items: center; overflow: hidden; padding: 85px 8.5%; }
+.cycle-closure-copy { position: relative; z-index: 2; width: 51%; }
+.cycle-closure h2 { font-size: clamp(42px, 4.5vw, 70px); line-height: 1.08; letter-spacing: -.045em; margin: 25px 0; font-weight: 600; }
+.cycle-closure h2 em { color: var(--lime); }
+.cycle-closure-copy > p:not(.cycle-eyebrow) { font-size: 16px; line-height: 1.7; color: #d6e0d0; }
+.cycle-closure-actions { display: flex; align-items: center; gap: 25px; margin-top: 28px; }
+.cycle-restart { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; color: #bed0b2; margin-top: 28px; }
+.cycle-closure-art { position: absolute; width: 58%; right: -4%; top: 50%; transform: translateY(-50%); }
+.cycle-closure .cycle-ecosystem-image { mix-blend-mode: normal; border-radius: 50%; mask-image: radial-gradient(ellipse, black 36%, transparent 70%); }
+.cycle-closure .cycle-art-caption { display: none; }
+.cycle-closure .cycle-pathways { opacity: .8; }
+.cycle-closure .cycle-return-path { stroke-width: 6; color: var(--lime); }
+.cycle-notes { padding: 35px 8.5% 45px; }
+.cycle-notes details { border-bottom: 1px solid var(--line); padding: 18px 0; scroll-margin-top: 110px; }
+.cycle-notes summary { cursor: pointer; font-size: 14px; font-weight: 600; }
+.cycle-notes details > div { max-width: 850px; font-size: 14px; line-height: 1.8; color: var(--muted); padding: 18px 0 0; }
+.cycle-notes p + p { margin-top: 12px; }
+.cycle-notes a { text-decoration: underline; text-underline-offset: 3px; }
+@media (min-width: 769px) and (max-height: 800px) {
+  .cycle-hero { padding-top: 30px; padding-bottom: 50px; }
+  .cycle-hero h1 { font-size: clamp(48px, 4.8vw, 72px); margin-block: 18px; }
+  .cycle-hero-invitation { margin-top: 20px; }
+  .is-cinematic .cycle-scene-content { padding-top: 25px; padding-bottom: 65px; }
+  .is-cinematic .cycle-chapter-copy h2 { font-size: clamp(34px, 3.3vw, 48px); margin-top: 18px; }
+  .is-cinematic .cycle-chapter-description { font-size: 14px; line-height: 1.7; margin-top: 18px; }
+  .is-cinematic .cycle-sorter { padding: 18px 22px; }
+  .is-cinematic .cycle-bin { height: 115px; }
+  .is-cinematic .cycle-scan-area { padding: 12px 0 0; min-height: 85px; }
+  .is-cinematic .cycle-dashboard { padding: 18px; }
+  .is-cinematic .cycle-dashboard-heading { margin-block: 16px; }
+  .is-cinematic .cycle-dashboard-metrics > div { padding: 10px; }
+  .is-cinematic .cycle-dashboard-metrics svg { margin-bottom: 6px; }
+  .is-cinematic .cycle-charts { margin-top: 15px; }
+}
+@media (max-width: 1050px) and (min-width: 769px) {
+  .cycle-hero-copy { width: 37%; }
+  .cycle-hero-art { width: 68%; right: 0; }
+  .cycle-hero-description { max-width: 280px; font-size: 14px; }
+  .cycle-hero-actions { gap: 14px; }
+  .cycle-hero .button { padding: 13px 16px; font-size: 12px; }
+  .cycle-hero .cycle-text-link { font-size: 12px; }
+  .cycle-hotspot { padding: 7px 9px; gap: 6px; }
+  .cycle-hotspot-label { font-size: 11px; }
+  .cycle-hotspot-number { font-size: 17px; }
+  .cycle-rail { left: 9px; width: 45px; }
+  .cycle-scene-content { padding-left: 9%; padding-right: 4%; }
+  .cycle-scene--segregation .cycle-scene-content { gap: 4%; }
+  .cycle-sorter { width: 58%; padding: 18px; }
+  .cycle-demo-header .cycle-demo-badge { margin-left: 0; }
+  .cycle-item-options button { flex-direction: column; }
+  .cycle-bins { gap: 15px; padding: 0; }
+  .cycle-bin strong { font-size: 12px; }
+  .cycle-bin > span { font-size: 9px; }
+  .cycle-chapter-copy h2 { font-size: 35px; }
+  .cycle-chapter-description { font-size: 14px; line-height: 1.7; }
+  .cycle-scene--reports .cycle-scene-content { gap: 4%; }
+  .cycle-scene--reports .cycle-chapter-copy { width: 35%; }
+  .cycle-dashboard { width: 61%; padding: 18px; }
+  .cycle-dashboard-top > span:first-child { font-size: 0; }
+  .cycle-dashboard-heading { flex-wrap: wrap; }
+  .cycle-dashboard-heading h3 { font-size: 16px; }
+  .cycle-dashboard-metrics strong { font-size: 23px; }
+  .cycle-dashboard-metrics > div { padding: 10px; }
+  .cycle-charts { gap: 15px; }
+  .cycle-dashboard-bottom > span { max-width: 120px; }
+}
+@media (max-width: 768px) {
+  .living-cycle { --cycle-header: 73px; }
+  .cycle-hero { min-height: auto; display: block; padding: 34px 22px 0; }
+  .cycle-hero-copy { width: 100%; padding-bottom: 0; }
+  .cycle-hero h1 { font-size: clamp(43px, 9.5vw, 66px); margin: 18px 0 16px; max-width: 550px; }
+  .cycle-hero h1 br { display: none; }
+  .cycle-hero h1 br::after { content: ' '; }
+  .cycle-hero h1 em { display: block; }
+  .cycle-hero h1 { word-spacing: .02em; }
+  .cycle-hero-accent { font-size: 16px; }
+  .cycle-hero-description { max-width: 480px; font-size: 14px; line-height: 1.6; }
+  .cycle-hero-actions { margin-top: 18px; gap: 23px; }
+  .cycle-hero-actions .button { padding: 12px 16px; font-size: 13px; }
+  .cycle-hero-invitation { display: none; }
+  .cycle-hero-art { position: relative; width: calc(100% + 40px); margin-left: -20px; right: auto; top: auto; transform: none; margin-top: 20px; }
+  .cycle-hero-bottom { position: static; padding: 17px 0; gap: 9px; flex-wrap: wrap; font-size: 10px; }
+  .cycle-hero-bottom > span:nth-child(2) { display: none; }
+  .cycle-hotspot { gap: 5px; padding: 6px; min-height: 38px; border-radius: 5px; }
+  .cycle-hotspot-number { font-size: 16px; }
+  .cycle-hotspot-label { font-size: 10px; }
+  .cycle-hotspot small { font-size: 8px; margin-top: 2px; }
+  .cycle-hotspot::after { height: 9px; }
+  .cycle-hotspot:nth-of-type(7) { left: 14% !important; }
+  .cycle-art-caption { font-size: 8px; bottom: 0; }
+  .cycle-rail { top: auto; bottom: 12px; left: 50%; transform: translate(-50%, 100px); width: auto; max-width: calc(100% - 20px); flex-direction: row; border-radius: 30px; padding: 5px; gap: 1px; }
+  .cycle-rail.is-visible { transform: translate(-50%, 0); }
+  .cycle-rail a { width: 35px; height: 39px; flex-shrink: 0; font-size: 11px; }
+  .cycle-rail .cycle-rail-home { margin: 0; }
+  .cycle-rail a::after, .cycle-rail-tooltip { display: none; }
+  .cycle-scene { min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
+  .cycle-scene-content { padding: 37px 25px 32px; height: auto; min-height: 0; display: flex; flex-direction: column; align-items: stretch; gap: 26px !important; }
+  .cycle-chapter-copy, .cycle-scene .cycle-chapter-copy { width: 100%; max-width: none; }
+  .cycle-chapter-copy h2, .cycle-scene--reports .cycle-chapter-copy h2 { font-size: clamp(32px, 7.5vw, 47px); margin-top: 17px; max-width: 580px; }
+  .cycle-chapter-copy h2 em { margin-top: 8px; }
+  .cycle-chapter-description { font-size: 15px; line-height: 1.75; margin-top: 18px; max-width: 550px !important; }
+  .cycle-eyebrow { font-size: 10px; letter-spacing: .11em; }
+  .cycle-giant-number { font-size: 160px; top: 0; left: auto !important; right: 15px; }
+  .cycle-scene .cycle-photo-frame { position: relative; inset: auto; height: 350px; width: 100%; border-radius: 0; order: 2; opacity: 1; }
+  .cycle-scene .cycle-photo-frame::after { display: none; }
+  .cycle-scene .cycle-scene-content { order: 1; }
+  .cycle-scene-footer { position: relative; inset: auto; order: 3; padding: 22px 25px; font-size: 11px; }
+  .cycle-scene--kitchen-waste .cycle-scene-footer > span:last-child, .cycle-scene--organic-compost .cycle-scene-footer > span:first-child { color: inherit; text-shadow: none; }
+  .cycle-chapter-detail { width: 100%; margin-top: 20px; padding-top: 15px; }
+  .cycle-scene--kitchen-waste .cycle-photo-frame { border-radius: 70px 0 0 0; }
+  .cycle-scene--segregation .cycle-photo-frame { height: 160px; }
+  .cycle-scene--segregation .cycle-scene-photo { object-position: center 43%; }
+  .cycle-sorter { width: 100%; max-width: none; padding: 20px 16px; }
+  .cycle-demo-header { gap: 6px; font-size: 12px; }
+  .cycle-demo-header .cycle-demo-badge { font-size: 9px; padding: 4px 7px; }
+  .cycle-item-options { margin-top: 20px; gap: 5px; }
+  .cycle-item-options button { font-size: 10px; padding: 10px 5px; flex-direction: column; }
+  .cycle-bins { gap: 20px; padding: 0 3px; }
+  .cycle-bin { height: 125px; }
+  .cycle-bin strong { font-size: 12px; }
+  .cycle-bin > span { font-size: 9px; }
+  .cycle-sort-note { font-size: 12px; }
+  .cycle-demo-disclaimer { font-size: 10px; }
+  .cycle-scene--biogas .cycle-photo-frame { height: 300px; }
+  .cycle-digestion { max-width: 440px; }
+  .cycle-digestion-input { font-size: 11px; gap: 8px; }
+  .cycle-photo-credit { position: relative; inset: auto; order: 4; text-align: center; font-size: 9px; padding: 0 15px 18px; }
+  .cycle-scene--renewable-energy .cycle-photo-frame { height: 340px; }
+  .cycle-scene--organic-compost .cycle-scene-content { padding: 37px 25px 32px; }
+  .cycle-scene--organic-compost .cycle-photo-frame { border-radius: 0 0 70px 0; }
+  .cycle-scene--farmers .cycle-scene-content { padding-bottom: 32px; }
+  .cycle-scene--farmers .cycle-photo-frame { height: 440px; }
+  .cycle-scene--farmers .cycle-scene-photo { object-position: 65% center; }
+  .cycle-dashboard { width: 100%; max-width: none; padding: 18px; border-radius: 8px; }
+  .cycle-dashboard-top { padding-bottom: 14px; }
+  .cycle-dashboard-top > span:first-child { font-size: 0; gap: 3px; }
+  .cycle-dashboard-top .cycle-demo-badge { font-size: 9px; }
+  .cycle-dashboard-heading { flex-wrap: wrap; gap: 12px; margin: 18px 0; }
+  .cycle-dashboard-heading h3 { font-size: 18px; }
+  .cycle-dashboard-metrics { grid-template-columns: repeat(2, 1fr); }
+  .cycle-dashboard-metrics > div { padding: 13px 10px; }
+  .cycle-dashboard-metrics strong { font-size: 25px; }
+  .cycle-charts { gap: 15px; grid-template-columns: 1.5fr 1fr; }
+  .cycle-ring { width: 85px; }
+  .cycle-ring > span { font-size: 22px; }
+  .cycle-dashboard-bottom > span { max-width: 140px; line-height: 1.5; }
+  .cycle-dashboard-bottom button { font-size: 10px; white-space: nowrap; }
+  .cycle-closure { padding: 50px 25px 0; display: flex; flex-direction: column; min-height: 0; }
+  .cycle-closure-copy { width: 100%; }
+  .cycle-closure h2 { font-size: clamp(40px, 9vw, 64px); margin: 20px 0; }
+  .cycle-closure-actions { gap: 20px; }
+  .cycle-closure-actions .button { font-size: 12px; padding: 13px 16px; }
+  .cycle-closure-actions .cycle-text-link { font-size: 12px; }
+  .cycle-closure-art { position: relative; top: auto; right: auto; transform: none; width: calc(100% + 50px); margin: 5px -25px -20px; }
+  .cycle-notes { padding: 20px 25px 35px; }
+  .cycle-notes details > div { font-size: 13px; }
+}
+@media (max-width: 360px) {
+  .cycle-hero { padding-inline: 18px; }
+  .cycle-hotspot { padding: 5px; }
+  .cycle-hotspot-label { font-size: 9px; }
+  .cycle-hotspot-number { font-size: 14px; }
+  .cycle-hotspot small { display: none; }
+  .cycle-scene-content { padding-inline: 18px !important; }
+  .cycle-bins { gap: 14px; }
+  .cycle-demo-header .cycle-demo-badge { margin-left: 0; }
+  .cycle-dashboard { padding: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .living-cycle *, .living-cycle *::before, .living-cycle *::after { animation: none !important; transition: none !important; }
+  .cycle-digestion svg circle { display: none; }
+  .cycle-hero-art { will-change: auto; }
+}
