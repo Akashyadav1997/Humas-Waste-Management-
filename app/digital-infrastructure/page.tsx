@@ -6,6 +6,7 @@ import chapters from "@/public/images/digital-infrastructure/game-chapters.png";
 import scan from "@/public/images/digital-infrastructure/scan-identify-dispose.png";
 import journey from "@/public/images/digital-infrastructure/application-journey.png";
 import summary from "@/public/images/digital-infrastructure/smarter-segregation.png";
+import { PresentationViewer } from "@/components/presentation-viewer";
 import "./digital-infrastructure.css";
 
 export const metadata: Metadata = {
@@ -136,6 +137,7 @@ export default function DigitalInfrastructurePage() {
           <Preview src={summary} alt="AI app summary showing a newspaper identified as dry waste with a blue-bin recommendation, alongside waste identification, directory, recycling and composting benefits" caption="A smarter way to segregate waste" />
         </div>
       </section>
+      <PresentationViewer />
     </>
   );
 }

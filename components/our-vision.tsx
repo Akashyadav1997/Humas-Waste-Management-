@@ -1,7 +1,7 @@
-import { Flame, Sprout } from "lucide-react";
+import { Flame, Gamepad2, Sprout } from "lucide-react";
 import { site } from "@/content/site";
 
-const outcomeIcons = [Flame, Sprout];
+const outcomeIcons = [Flame, Gamepad2, Sprout];
 
 export function OurVision() {
   const { vision } = site;
@@ -16,7 +16,6 @@ export function OurVision() {
           </h2>
           <p className="section-description">{vision.description}</p>
           <p className="section-description">{vision.workforce}</p>
-          <p className="section-description">{vision.digitalInitiative}</p>
           <div className="vision-outcomes">
             {vision.outcomes.map((outcome, index) => {
               const Icon = outcomeIcons[index];

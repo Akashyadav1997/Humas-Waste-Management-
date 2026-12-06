@@ -99,14 +99,18 @@ export const site = {
     title: "Energy for India.",
     titleItalic: "Goodness for the earth.",
     description:
-      "Our vision is to build a biogas plant that turns kitchen waste into clean energy. We will help society understand the potential of kitchen waste by creating and providing digital infrastructure for online learning programmes, an AI module, and an app.",
-    workforce: "These digital platforms will support both the public and the workforce involved in waste collection and segregation.",
-    digitalInitiative: "We will provide games and an AI model for online learning and training, helping people segregate waste and overcome everyday segregation challenges.",
+      "Our vision is to build a biogas plant that turns kitchen waste into clean energy. We will help society understand the potential of kitchen waste and provide digital infrastructure with online games for learning and an AI module.",
+    workforce: "These digital platforms will not only help the public but will also help the workforce involved in waste collection and segregation activities.",
     outcomes: [
       {
         title: "A more energy-independent India",
         description:
           "Locally produced compressed biogas (CBG) can help reduce our reliance on imported fossil fuels and conserve foreign exchange reserves — unlocking the energy potential of everyday kitchen waste.",
+      },
+      {
+        title: "Digital learning and AI-assisted waste segregation",
+        description:
+          "Providing digital infrastructure with games and an AI model for online learning and training programmes. The AI model will help with waste segregation and reduce segregation impediments and challenges.",
       },
       {
         title: "A stronger future for organic farming",
