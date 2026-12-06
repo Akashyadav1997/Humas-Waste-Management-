@@ -95,7 +95,7 @@ export default function AboutPage() {
               <div className="info-tile">
                 <span className="micro">04 / DIGITAL INITIATIVE</span>
                 <h3>Digital Initiative</h3>
-                <p>Developing an online game and an AI model to help society perform waste segregation.</p>
+                <p>Developing interactive educational games and AI-powered solutions to promote effective waste segregation and sustainable waste management practices.</p>
                 <Link href="/digital-infrastructure" className="digital-inline-link">Explore digital infrastructure</Link>
               </div>
             </div>
@@ -163,9 +163,6 @@ export default function AboutPage() {
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link href="/project" className="button">
                   Explore proposed specifications <ArrowUpRight className="page-arrow" />
-                </Link>
-                <Link href="/partners" className="button ghost">
-                  Feedstock collaboration <ArrowUpRight className="page-arrow" />
                 </Link>
               </div>
             </div>

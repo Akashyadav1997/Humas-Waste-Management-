@@ -15,10 +15,10 @@ export const site = {
   metadata: {
     title: "Humus Waste & Energy Management | Proposed Bioenergy Initiative",
     description:
-      "Humus Waste & Energy Management proposes to transform segregated organic waste into renewable biogas and organic fertilizers in New Delhi.",
+      "Humus Waste & Energy Management proposes to transform segregated organic waste into renewable biogas and organic fertilizers in Delhi.",
   },
   topline: {
-    badge: "PROPOSED RENEWABLE-ENERGY INITIATIVE / NEW DELHI",
+    badge: "PROPOSED RENEWABLE-ENERGY INITIATIVE / DELHI",
     tagline: "CIRCULAR BY DESIGN",
   },
   navigationCta: {
@@ -29,7 +29,7 @@ export const site = {
     { label: "Home", href: "/" },
     { label: "About", href: "/about" },
     { label: "Our Project", href: "/project" },
-    { label: "The Waste Cycle", href: "/waste-cycle" },
+    // { label: "The Waste Cycle", href: "/waste-cycle" },
     { label: "Digital Infrastructure", href: "/digital-infrastructure" },
     { label: "Contact", href: "/contact" },
   ],
@@ -68,7 +68,7 @@ export const site = {
       label: "INDICATIVE SITE REQUIREMENT",
       value: "4 acres",
       note: "Proposed concept*",
-      annotation: "Land area described in the New Delhi proposal",
+      annotation: "Land area described in the Delhi proposal",
     },
     {
       label: "FEEDSTOCK COLLECTION PLAN",
@@ -184,11 +184,11 @@ export const site = {
   },
   projectSection: {
     eyebrow: "THE PROPOSED PROJECT",
-    title: "Rooted in New Delhi. Built for a cleaner future.",
+    title: "Rooted in Delhi. Built for a cleaner future.",
     description:
-      "Planned for New Delhi, the proposed compressed biogas facility aims to transform segregated organic waste into renewable gas while recovering valuable organic manure from digestate.",
+      "Planned for Delhi, the proposed compressed biogas facility aims to transform segregated organic waste into renewable gas while recovering valuable organic manure from digestate.",
     facts: [
-      { label: "Location", value: "New Delhi" },
+      { label: "Location", value: "Delhi" },
       { label: "Technology", value: "Mesophilic anaerobic digestion and two-stage membrane gas upgrading" },
       { label: "Target Output", value: "4 TPD CBG" },
       { label: "Indicative Land", value: "Approx. 4 acres" },
@@ -242,7 +242,7 @@ export const site = {
     ],
   },
   technicalSpecs: {
-    site: "Approx. 4 acres in New Delhi",
+    site: "Approx. 4 acres in Delhi",
     collectionRadius: "Within 15 km radius to optimize transportation logistics and time",
     segregation: "2nd stage segregation (manual sorting + metal detector)",
     preparation: "Waste shredder and vertical agitator mixing tank to maintain optimum C:N ratio",

@@ -86,7 +86,7 @@ try {
       assert(!result.navigation.some(a => a.text === "Partners"));
       if (route === "/digital-infrastructure") {
         assert.equal(result.previews, 5);
-        assert.equal(result.gameLinks, 2);
+        assert.equal(result.gameLinks, 1);
         assert.equal(await evaluate(`document.querySelector('.nav-links a[aria-current="page"]').getAttribute('href')`), route);
       }
     }

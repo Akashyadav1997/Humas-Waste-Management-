@@ -6,7 +6,7 @@ import { site } from "@/content/site";
 export const metadata: Metadata = {
   title: "Our Project",
   description:
-    "Comprehensive engineering specifications and planning details for the proposed 4 TPD compressed biogas facility in New Delhi.",
+    "Comprehensive engineering specifications and planning details for the proposed 4 TPD compressed biogas facility in Delhi.",
 };
 
 export default function ProjectPage() {
@@ -14,14 +14,14 @@ export default function ProjectPage() {
     <>
       <section className="subhero" aria-labelledby="project-title">
         <div className="container">
-          <div className="micro">PROPOSED NEW DELHI FACILITY</div>
+          <div className="micro">PROPOSED DELHI FACILITY</div>
           <h1 id="project-title">
             A cleaner energy future,<br />
-            <em>planned in New Delhi.</em>
+            <em>planned in Delhi.</em>
           </h1>
           <p>
             Detailed engineering parameters, site requirements, and proposed technology configuration
-            for the 4 TPD compressed biogas and organic fertilizer initiative in New Delhi.
+            for the 4 TPD compressed biogas and organic fertilizer initiative in Delhi.
           </p>
         </div>
       </section>
@@ -54,7 +54,7 @@ export default function ProjectPage() {
                 </div>
                 <div>
                   <b>Proposed Location</b>
-                  <span>New Delhi</span>
+                  <span>Delhi</span>
                 </div>
                 <div>
                   <b>Target Output</b>
@@ -160,7 +160,7 @@ export default function ProjectPage() {
           {/* Strategic Location Details */}
           <div className="mt-20">
             <div className="micro text-[#267655] mb-2">LOCATION RATIONALE</div>
-            <h2 className="text-3xl lg:text-4xl">Why New Delhi?</h2>
+            <h2 className="text-3xl lg:text-4xl">Why Delhi?</h2>
             <div className="grid md:grid-cols-3 gap-6 mt-8">
               <div className="bg-white p-7 rounded-xl border border-[#d8dfd3]">
                 <MapPin className="w-8 h-8 text-[#267655] mb-4" />
@@ -293,9 +293,6 @@ export default function ProjectPage() {
             <div className="flex flex-wrap gap-4">
               <Link href="/process" className="button">
                 Review How It Works <ArrowUpRight className="page-arrow" />
-              </Link>
-              <Link href="/partners" className="button ghost">
-                Feedstock Partner Opportunities <ArrowUpRight className="page-arrow" />
               </Link>
             </div>
           </div>

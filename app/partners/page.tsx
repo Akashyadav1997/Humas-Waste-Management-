@@ -7,7 +7,7 @@ import { site } from "@/content/site";
 export const metadata: Metadata = {
   title: "Partnerships",
   description:
-    "Explore feedstock partnership opportunities for bulk waste generators within a 15 km radius of the proposed New Delhi bioenergy facility.",
+    "Explore feedstock partnership opportunities for bulk waste generators within a 15 km radius of the proposed Delhi bioenergy facility.",
 };
 
 const partnerIcons = [
@@ -31,7 +31,7 @@ export default function PartnersPage() {
           </h1>
           <p>
             We are preparing feedstock partnerships with bulk organic waste generators within a 15 km radius
-            of New Delhi to ensure reliable, clean inputs for the proposed bioenergy facility.
+            of Delhi to ensure reliable, clean inputs for the proposed bioenergy facility.
           </p>
         </div>
       </section>
@@ -48,7 +48,7 @@ export default function PartnersPage() {
                 at source, preserving its organic energy value while diverting tons of discard away from overflowing landfills.
               </p>
               <p>
-                Our collection strategy limits procurement to a <strong>15 km radius</strong> around New Delhi.
+                Our collection strategy limits procurement to a <strong>15 km radius</strong> around Delhi.
                 This regional focus achieves three critical operational advantages:
               </p>
               <ul className="space-y-3 mt-4 text-sm text-[#1e3026]">
@@ -86,7 +86,7 @@ export default function PartnersPage() {
             <div className="micro text-[#267655] mb-2">ELIGIBLE GENERATOR CATEGORIES</div>
             <h2 className="text-3xl lg:text-4xl">Potential Feedstock Partners</h2>
             <p className="text-sm text-[#5d6e63] mt-2 mb-8 max-w-2xl">
-              As outlined in the New Delhi project feasibility study, the following bulk waste generators are
+              As outlined in the Delhi project feasibility study, the following bulk waste generators are
               suitable for structured long-term feedstock supply agreements:
             </p>
 
@@ -161,7 +161,7 @@ export default function PartnersPage() {
                     Register Exploratory Interest <ArrowUpRight className="page-arrow" />
                   </Link>
                   <Link href="/project" className="button ghost max-w-full whitespace-normal!">
-                    Review New Delhi Facility Specs <ArrowUpRight className="page-arrow" />
+                    Review Delhi Facility Specs <ArrowUpRight className="page-arrow" />
                   </Link>
                 </div>
               </div>

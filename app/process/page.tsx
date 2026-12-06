@@ -31,7 +31,7 @@ export default function ProcessPage() {
             <div className="micro text-[#267655] mb-2">INTEGRATED WORKFLOW</div>
             <h2 id="process-diagram-heading">One input stream. Two high-value outputs.</h2>
             <p>
-              The proposed New Delhi facility is engineered for continuous 24/7 operation throughout the year.
+              The proposed Delhi facility is engineered for continuous 24/7 operation throughout the year.
               Every batch of segregated organic waste collected from bulk urban generators undergoes precise
               pre-treatment before biological conversion into clean energy and soil regenerators.
             </p>

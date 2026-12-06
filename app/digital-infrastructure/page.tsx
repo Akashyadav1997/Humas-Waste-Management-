@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image, { type StaticImageData } from "next/image";
-import { Gamepad2, ScanLine, Smartphone, Users } from "lucide-react";
+import { Gamepad2, Play, ScanLine, Smartphone, Users } from "lucide-react";
 import registration from "@/public/images/digital-infrastructure/game-registration.png";
 import chapters from "@/public/images/digital-infrastructure/game-chapters.png";
 import scan from "@/public/images/digital-infrastructure/scan-identify-dispose.png";
@@ -34,11 +34,6 @@ export default function DigitalInfrastructurePage() {
         <div className="container">
           <div className="micro">DIGITAL INFRASTRUCTURE</div>
           <h1 id="digital-title">Learn to segregate.<br /><em>Make every waste count.</em></h1>
-          <p>Online games and AI-assisted learning to help the public and waste collection teams understand waste, choose the right bin, and build better everyday habits.</p>
-          <div className="digital-actions">
-            <a href={gameUrl} className="button white">Play the web game</a>
-            <a href="#ai-model" className="digital-hero-link">Explore our AI model</a>
-          </div>
         </div>
       </section>
 
@@ -50,7 +45,7 @@ export default function DigitalInfrastructurePage() {
               <h2 id="digital-learning-title" className="section-heading">Better segregation starts with <em>understanding.</em></h2>
             </div>
             <div className="digital-copy">
-              <p>From social media and online payments to shopping, learning platforms, and games, digital tools are part of everyday life. This widespread adoption offers an opportunity to inform and educate people about good waste segregation practices.</p>
+              <p>Today’s world becoming digital and each individual directly using multiple type of digital platforms form example social media, online payments, Digital shopping, learning platforms, Onlie games and multiple other online related platforms. This fast and interested adoption can be utilized to inform and educate people to adopt good segregation practice.</p>
               <p>We propose interactive training and learning that helps people overcome segregation challenges, quickly identify waste, and find the right bin for disposal.</p>
             </div>
           </div>
@@ -64,7 +59,7 @@ export default function DigitalInfrastructurePage() {
             <a href="#ai-model" className="digital-option">
               <ScanLine size={30} aria-hidden="true" />
               <h3>AI model</h3>
-              <p>Computer vision, profile-based guidance, a waste directory, recent scan history, and disposal instructions.</p>
+              <p>Computer vision–based AI module with profile-based guidance, a waste directory, recent scan history, and disposal instructions.</p>
               <span>Explore the AI model</span>
             </a>
           </nav>
@@ -78,7 +73,12 @@ export default function DigitalInfrastructurePage() {
               <div className="micro eyebrow">ONLINE GAMES</div>
               <h2 id="games-title" className="section-heading">Small challenges.<br /><em>Better daily choices.</em></h2>
               <div className="digital-tags"><span><Users size={16} aria-hidden="true" /> Ages 10 and above</span><span><Smartphone size={16} aria-hidden="true" /> Web &amp; phones</span></div>
-              <a href={gameUrl} className="button">Play the waste segregation game</a>
+              <div className="digital-game-launch">
+                <strong>Waste segregation game</strong>
+                <a href={gameUrl} className="button" aria-label="Click to play the waste segregation game">
+                  <Play size={16} aria-hidden="true" /> Click to play
+                </a>
+              </div>
             </div>
             <div className="digital-copy">
               <p>Our game is designed for people aged 10 and above, with web and phone-based learning focused on the waste segregation challenges and opportunities encountered in everyday life.</p>
@@ -97,7 +97,7 @@ export default function DigitalInfrastructurePage() {
         <div className="container">
           <div className="digital-intro">
             <div>
-              <div className="micro eyebrow">AI MODEL / COMPUTER VISION</div>
+              <div className="micro eyebrow">AI MODEL</div>
               <h2 id="ai-title" className="section-heading">Scan. Identify.<br /><em>Dispose with confidence.</em></h2>
             </div>
             <div className="digital-copy">
@@ -114,7 +114,7 @@ export default function DigitalInfrastructurePage() {
                 <li>Identification of waste types and the appropriate colour-coded bin.</li>
                 <li>Waste-specific safety instructions, such as keeping an item away from children, wrapping it in paper, or reporting it promptly.</li>
                 <li>Information about risks if the recommended measures are not followed.</li>
-                <li>A growing municipal solid waste (MSW) database.</li>
+                <li>Maintain a growing municipal solid waste (MSW) database.</li>
                 <li>Optional location information, only if the user chooses to share it.</li>
               </ul>
             </div>
