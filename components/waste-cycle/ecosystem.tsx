@@ -4,8 +4,9 @@ import { stages, stageNumber } from "./stages";
 export function Ecosystem({ compact = false }: { compact?: boolean }) {
   return (
     <div className={`cycle-ecosystem${compact ? " cycle-ecosystem--closing" : ""}`}>
-      <Image src="/images/waste-cycle/ecosystem-overview.webp" width={1536} height={1024}
-        alt="Concept illustration of a circular community: a household, collection and sorting shed, biogas digesters, energy generator, compost bay, farmer and reporting station."
+      <div className="cycle-ecosystem-media">
+      <Image src="/images/waste-cycle/ecosystem-six-stages.webp" width={1536} height={1024}
+        alt="Concept illustration of a circular community: a household, collection and sorting shed, biogas digesters, energy generator, compost bay and agricultural fields."
         sizes={compact ? "(max-width: 768px) 100vw, 55vw" : "(max-width: 768px) 100vw, 70vw"}
         preload={!compact} className="cycle-ecosystem-image" />
       <svg className="cycle-pathways" viewBox="0 0 1000 667" fill="none" aria-hidden="true">
@@ -18,12 +19,12 @@ export function Ecosystem({ compact = false }: { compact?: boolean }) {
           <path d="M475 555 Q350 610 250 555" />
           <path className="cycle-return-path" d="M160 455 Q125 355 205 310" />
         </g>
-        <path className="cycle-data-path" d="M105 347 Q380 360 515 240 M105 347 Q410 680 845 475 M105 347 Q350 100 820 260" />
       </svg>
+      </div>
       {!compact && stages.map((stage, index) => (
         <a key={stage.id} href={`#${stage.id}`} className="cycle-hotspot" style={{ left: `${stage.x}%`, top: `${stage.y}%` }} aria-label={`${stageNumber(index)}: Explore ${stage.label}`}>
           <span className="cycle-hotspot-number">{stageNumber(index)}</span>
-          <span className="cycle-hotspot-label">{stage.short}<small>{index === 1 ? "AI assisted" : index === 6 ? "Across the cycle" : index === 4 ? "Treated digestate" : ""}</small></span>
+          <span className="cycle-hotspot-label">{stage.short}<small>{index === 1 ? "AI · Education · App" : index === 4 ? "Treated digestate" : ""}</small></span>
         </a>
       ))}
       <span className="cycle-art-caption">Concept ecosystem · illustrative</span>

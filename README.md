@@ -39,16 +39,16 @@ Interactive components include the navigation, homepage lens switcher, contact f
 
 ## The Living Cycle
 
-`/waste-cycle` preserves the shared header, footer, brand tokens and font families. The seven-stage content lives in `components/waste-cycle/stages.ts`; page-specific styles are isolated in `app/waste-cycle/waste-cycle.css`.
+`/waste-cycle` preserves the shared header, footer, brand tokens and font families. The six-stage content lives in `components/waste-cycle/stages.ts`; page-specific styles are isolated in `app/waste-cycle/waste-cycle.css`.
 
-- Desktop viewports wider than 768px and at least 650px high use a CSS sticky viewport with GSAP ScrollTrigger. Each chapter receives 115vh of native scrolling. Mask reveals, image zoom, parallax and overlapping transitions reverse when scrolling upward. The viewport releases into the circular closure.
+- Desktop viewports wider than 768px and at least 650px high use a CSS sticky viewport with GSAP ScrollTrigger. Each chapter receives 120vh of native scrolling. Mask reveals, image zoom, parallax and overlapping transitions reverse when scrolling upward. The viewport releases into the circular closure.
 - Smaller screens, short desktop windows, reduced-motion preferences and the initial server render use natural vertical chapters. ScrollTrigger contexts, listeners and observers are cleaned up on unmount or media-query changes.
 - Ecosystem hotspots and the progress rail link to real chapter anchors, including direct URLs such as `/waste-cycle#organic-compost`.
 - Segregation is a clearly labelled preset demonstration, not a live AI service. Green/blue/red are proposed categories subject to local requirements. No segregation game was present to link to.
-- The reporting dashboard uses React and SVG, with illustrative week/month data and a labelled sample CSV export. No HWAEM operational statistics are asserted.
+- Reports are no longer a cycle stage or dashboard. Stage two contains the line “AI / Segregation Education / App reports”. Each of the six stages has a three-image visual explanation with a keyboard-accessible enlarged view; the detailed digestion and digestate-treatment illustrations are explicitly conceptual.
 - Local WebP images, licensing, replacement briefs and the exact built-in Image Gen prompt are in `public/images/waste-cycle/asset-manifest.json` and `ecosystem-overview.prompt.txt`. Licensed stock is illustrative; the kitchen and sorting images are documented placeholders for future Indian/company-specific photography. The farmer photograph is from Amaravati, India; the credited reference biogas facility is in Germany.
 
-Run `node scripts/verify-waste-cycle.mjs` with Node 22+, isolated Chrome on debugging port 9227, and the app running on port 3000. Override the app origin with `CYCLE_QA_URL`. This checks responsive widths, image loading, all seven chapter links, reverse navigation, keyboard classification, dashboard filtering/export, mobile navigation, reduced motion and a direct chapter URL. Evidence is saved as `qa/waste-cycle-*`.
+Run `node scripts/verify-waste-cycle.mjs` with Node 22+, isolated Chrome on debugging port 9227, and the app running on port 3000. Override the app origin with `CYCLE_QA_URL`. This checks responsive widths, image loading, all six chapter links, reverse navigation, keyboard classification, enlarged image navigation, Escape/focus restoration, mobile navigation, reduced motion and a direct chapter URL. Evidence is saved as `qa/waste-cycle-*`.
 
 If Turbopack cannot create a worker port in a restricted environment, `npm run build -- --webpack` verifies the same production application using Next.js’s supported alternative builder. Build-time access to the existing Google Fonts endpoints is still needed.
 

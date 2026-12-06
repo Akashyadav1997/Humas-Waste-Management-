@@ -31,7 +31,7 @@ export default function ProcessPage() {
             <div className="micro text-[#267655] mb-2">INTEGRATED WORKFLOW</div>
             <h2 id="process-diagram-heading">One input stream. Two high-value outputs.</h2>
             <p>
-              The proposed Ghitorni facility is engineered for continuous 24/7 operation throughout the year.
+              The proposed New Delhi facility is engineered for continuous 24/7 operation throughout the year.
               Every batch of segregated organic waste collected from bulk urban generators undergoes precise
               pre-treatment before biological conversion into clean energy and soil regenerators.
             </p>
@@ -142,7 +142,7 @@ export default function ProcessPage() {
                 <div className="bg-[#0b2b20] p-4 rounded-xl border border-white/10 space-y-2 text-xs text-[#d0dfd2]">
                   <div className="flex justify-between">
                     <span>Target Output:</span>
-                    <strong className="text-white">3 TPD CBG</strong>
+                    <strong className="text-white">4 TPD CBG</strong>
                   </div>
                   <div className="flex justify-between">
                     <span>Purification:</span>

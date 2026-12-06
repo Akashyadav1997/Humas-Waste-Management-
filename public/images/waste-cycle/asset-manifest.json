@@ -1,14 +1,20 @@
 {
   "scope": "The Living Cycle /waste-cycle",
-  "status": "Concept artwork and licensed illustrative stock. No imagery represents HWAEM operations. Company-specific photography remains a future replacement.",
+  "status": "Six physical stages. AI / Segregation Education / App reports is a supporting line in stage two only. Photographs, conceptual diagrams and expandable three-image sequences explain the process.",
+  "outstandingRasterAssets": [
+    "Wide agricultural landscape showing fertilizer use, growing crops, and harvest. The current farmer file is a portrait and is kept as the supporting photograph.",
+    "Documentary Indian kitchen with a separate organic bin. The current Pexels kitchen photograph is kept.",
+    "Documented biogas cooking or generation equipment. The current flame photograph is kept as an illustrative application.",
+    "Macro of treated, tested digestate. The current soil photograph is kept and recropped toward the hands."
+  ],
   "assets": [
     {
       "file": "ecosystem-overview.webp",
       "type": "AI-generated architectural concept illustration",
       "tool": "Built-in image_gen.imagegen",
       "promptFile": "ecosystem-overview.prompt.txt",
-      "dimensions": "1536 × 1024",
-      "status": "Final concept illustration; not documentary photography"
+      "dimensions": "1536 \u00d7 1024",
+      "status": "Original seven-stage concept retained for provenance; superseded on the page by ecosystem-six-stages.webp."
     },
     {
       "file": "kitchen-waste.webp",
@@ -22,7 +28,7 @@
       "source": "https://www.pexels.com/photo/6591432/",
       "author": "cottonbro studio",
       "license": "https://www.pexels.com/license/",
-      "status": "Licensed stock placeholder showing plastic separation. Three proposed bin categories are separately illustrated in the interactive UI, not claimed to be in this photo.",
+      "status": "Used in the stage-two image sequence to illustrate the separate dry-recyclables route. Not shown as organic feedstock.",
       "replacementBrief": "Real Indian sorting station with green, blue and red wheeled bins, clean source-segregated materials and an optional conveyor. Avoid incompatible labels or logos."
     },
     {
@@ -32,7 +38,7 @@
       "author": "Thzorro77",
       "license": "https://creativecommons.org/licenses/by-sa/4.0/",
       "adaptation": "WebP conversion and responsive CSS crop; adapted image remains CC BY-SA 4.0. Attribution and license links are displayed on the page.",
-      "status": "Real reference facility in Sundern, Germany, explicitly labelled on page",
+      "status": "Supporting reference photograph of a real facility in Sundern, Germany. The chapter's process story is the vector cutaway, which is not this facility.",
       "replacementBrief": "Approved HWAEM facility photograph when available, or an Indian digester installation with documented permission and accurate site credit."
     },
     {
@@ -57,12 +63,43 @@
       "author": "Mohan Nannapaneni",
       "license": "https://www.pexels.com/license/",
       "location": "Amaravati, Andhra Pradesh, India",
-      "status": "Licensed Indian documentary stock, not a HWAEM partner or testimonial"
+      "status": "Licensed Indian documentary portrait, not a HWAEM partner or testimonial. Used with a lighter scrim. A wide harvest landscape is still outstanding."
+    },
+    {
+      "component": "components/waste-cycle/process-diagrams.tsx",
+      "type": "Original SVG process diagrams",
+      "status": "Conceptual input-process-output drawings for kitchen collection, three-stream sorting, digester cutaway, energy distribution, digestate treatment, and the return of food to the kitchen. Not engineering drawings and not a depiction of an HWAEM facility."
     },
     {
       "component": "components/waste-cycle/impact-dashboard.tsx",
       "type": "React UI with accessible SVG charts",
-      "status": "Illustrative sample data. Never operational metrics. CSV export carries the same disclosure."
+      "status": "Retained source component; no longer imported or displayed on the Living Cycle page. Reports are mentioned only as stage-two support."
+    },
+    {
+      "file": "ecosystem-six-stages.webp",
+      "type": "AI-generated educational concept illustration",
+      "tool": "Built-in image_gen.imagegen",
+      "promptFile": "ecosystem-six-stages.prompt.txt",
+      "status": "Six-stage ecosystem with the reporting kiosk removed. Not engineering documentation or a real HWAEM facility."
+    },
+    {
+      "file": "digestion-cutaway.webp",
+      "type": "AI-generated educational concept illustration",
+      "tool": "Built-in image_gen.imagegen",
+      "promptFile": "digestion-cutaway.prompt.txt",
+      "status": "Digester cutaway with independent biogas and digestate outlets. Not engineering documentation or a real HWAEM facility."
+    },
+    {
+      "file": "digestate-treatment.webp",
+      "type": "AI-generated educational concept illustration",
+      "tool": "Built-in image_gen.imagegen",
+      "promptFile": "digestate-treatment.prompt.txt",
+      "status": "Digestate separation, maturation, quality checks and return to soil. Not engineering documentation or a real HWAEM facility."
+    },
+    {
+      "component": "components/waste-cycle/visual-sequence.tsx",
+      "type": "Accessible three-image explanation per chapter",
+      "status": "18 contextual views across six stages; native modal dialogs, keyboard controls, captions and explicit photograph/concept distinctions."
     }
   ]
 }

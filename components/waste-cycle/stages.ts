@@ -21,7 +21,7 @@ export const stages: readonly Stage[] = [
     caption: "A small everyday action. A whole new possibility.", x: 22, y: 17,
   },
   {
-    id: "segregation", label: "AI-powered segregation", short: "Segregation",
+    id: "segregation", label: "Segregation", short: "Segregation",
     heading: "The right waste.", accent: "In the right place.",
     description: "Better sorting begins at the source. Our proposed approach separates wet, dry and domestic hazardous waste. Only suitable, uncontaminated organic material continues into the biogas stream.",
     image: "waste-segregation.webp", alt: "A person separating plastic bottles into a recycling container",
@@ -55,12 +55,7 @@ export const stages: readonly Stage[] = [
     image: "farmers-agriculture.webp", alt: "An Indian farmer wearing a white turban, standing in an agricultural field in Amaravati",
     caption: "The land gives. We give back.", x: 20, y: 75,
   },
-  {
-    id: "reports", label: "Reports & impact", short: "Reports",
-    heading: "Make every contribution count.", accent: "Measure. Learn. Improve.",
-    description: "A digital feedback layer connects the whole journey. Tracking collection, sorting, energy recovery and fertilizer production can help communities and partners understand what works — and what can work better.",
-    caption: "Better information. More informed action.", x: 10, y: 47,
-  },
+
 ];
 
 export const stageNumber = (index: number) => String(index + 1).padStart(2, "0");

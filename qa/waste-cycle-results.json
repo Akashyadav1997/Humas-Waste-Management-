@@ -5,67 +5,67 @@
       "width": 1440,
       "documentWidth": 1440,
       "headings": 1,
-      "chapters": 7,
+      "chapters": 6,
       "broken": [],
       "cinematic": true,
-      "title": "The Living Cycle — From Waste to Worth | Humus Waste & Energy Management",
+      "title": "The Living Cycle \u2014 From Waste to Worth | Humus Waste & Energy Management",
       "anchors": []
     },
     {
       "width": 1024,
       "documentWidth": 1024,
       "headings": 1,
-      "chapters": 7,
+      "chapters": 6,
       "broken": [],
       "cinematic": true,
-      "title": "The Living Cycle — From Waste to Worth | Humus Waste & Energy Management",
+      "title": "The Living Cycle \u2014 From Waste to Worth | Humus Waste & Energy Management",
       "anchors": []
     },
     {
       "width": 768,
       "documentWidth": 768,
       "headings": 1,
-      "chapters": 7,
+      "chapters": 6,
       "broken": [],
       "cinematic": false,
-      "title": "The Living Cycle — From Waste to Worth | Humus Waste & Energy Management",
+      "title": "The Living Cycle \u2014 From Waste to Worth | Humus Waste & Energy Management",
       "anchors": []
     },
     {
       "width": 390,
       "documentWidth": 390,
       "headings": 1,
-      "chapters": 7,
+      "chapters": 6,
       "broken": [],
       "cinematic": false,
-      "title": "The Living Cycle — From Waste to Worth | Humus Waste & Energy Management",
+      "title": "The Living Cycle \u2014 From Waste to Worth | Humus Waste & Energy Management",
       "anchors": []
     },
     {
       "width": 320,
       "documentWidth": 320,
       "headings": 1,
-      "chapters": 7,
+      "chapters": 6,
       "broken": [],
       "cinematic": false,
-      "title": "The Living Cycle — From Waste to Worth | Humus Waste & Energy Management",
+      "title": "The Living Cycle \u2014 From Waste to Worth | Humus Waste & Energy Management",
       "anchors": []
     },
     {
       "width": 1280,
       "documentWidth": 1280,
       "headings": 1,
-      "chapters": 7,
+      "chapters": 6,
       "broken": [],
       "cinematic": false,
-      "title": "The Living Cycle — From Waste to Worth | Humus Waste & Energy Management",
+      "title": "The Living Cycle \u2014 From Waste to Worth | Humus Waste & Energy Management",
       "anchors": []
     }
   ],
   "checks": [
-    "seven chapter navigation and reverse scroll",
+    "six chapter navigation and reverse scroll",
     "keyboard sorting, three categories",
-    "dashboard period switch and sample CSV download",
+    "18 image explanations, modal navigation, Escape and focus return",
     "closure releases and restart",
     "mobile menu and Escape",
     "reduced motion",
@@ -74,14 +74,9 @@
   "errors": [],
   "verification": {
     "typecheck": "passed",
-    "lint": "passed; one pre-existing unused err warning in app/contact/page.tsx:95",
-    "productionBuild": "passed with next build --webpack; Turbopack worker-port restriction in this environment",
-    "dependencyNote": "Existing Next.js dependency reported a security advisory; upgrade before public deployment.",
-    "finalBinLabelContrast": {
-      "green": 6.24,
-      "blue": 5.39,
-      "red": 5.36
-    },
-    "finalBinOpacityCheck": "All three bin labels render at opacity 1; direct segregation link verified."
+    "lint": "passed; pre-existing unused err warning at app/contact/page.tsx:95",
+    "productionBuild": "passed using next build --webpack",
+    "transitions": "Nine intermediate frames checked in both directions; no overlapping or missing chapter copy. See waste-cycle-transition-results.json.",
+    "knownDependencyAdvisory": "Existing Next.js security advisory remains; upgrade before public deployment."
   }
 }

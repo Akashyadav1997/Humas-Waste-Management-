@@ -23,6 +23,7 @@ export function SiteFooter() {
           <div>
             <div className="micro">Get involved</div>
             <div className="footer-links">
+              <Link href="/digital-infrastructure">Digital Infrastructure</Link>
               <Link href="/partners">Partnerships</Link>
               <Link href="/contact">Contact</Link>
               <a

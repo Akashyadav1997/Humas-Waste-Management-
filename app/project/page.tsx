@@ -6,7 +6,7 @@ import { site } from "@/content/site";
 export const metadata: Metadata = {
   title: "Our Project",
   description:
-    "Comprehensive engineering specifications and planning details for the proposed 3 TPD compressed biogas facility in Ghitorni, New Delhi.",
+    "Comprehensive engineering specifications and planning details for the proposed 4 TPD compressed biogas facility in New Delhi.",
 };
 
 export default function ProjectPage() {
@@ -14,14 +14,14 @@ export default function ProjectPage() {
     <>
       <section className="subhero" aria-labelledby="project-title">
         <div className="container">
-          <div className="micro">PROPOSED GHITORNI FACILITY</div>
+          <div className="micro">PROPOSED NEW DELHI FACILITY</div>
           <h1 id="project-title">
             A cleaner energy future,<br />
             <em>planned in New Delhi.</em>
           </h1>
           <p>
             Detailed engineering parameters, site requirements, and proposed technology configuration
-            for the 3 TPD compressed biogas and organic fertilizer initiative in Ghitorni.
+            for the 4 TPD compressed biogas and organic fertilizer initiative in New Delhi.
           </p>
         </div>
       </section>
@@ -54,11 +54,11 @@ export default function ProjectPage() {
                 </div>
                 <div>
                   <b>Proposed Location</b>
-                  <span>Ghitorni, New Delhi</span>
+                  <span>New Delhi</span>
                 </div>
                 <div>
                   <b>Target Output</b>
-                  <span>3 TPD CBG</span>
+                  <span>4 TPD CBG</span>
                 </div>
                 <div>
                   <b>Indicative Land</b>
@@ -160,14 +160,15 @@ export default function ProjectPage() {
           {/* Strategic Location Details */}
           <div className="mt-20">
             <div className="micro text-[#267655] mb-2">LOCATION RATIONALE</div>
-            <h2 className="text-3xl lg:text-4xl">Why Ghitorni, New Delhi?</h2>
+            <h2 className="text-3xl lg:text-4xl">Why New Delhi?</h2>
             <div className="grid md:grid-cols-3 gap-6 mt-8">
               <div className="bg-white p-7 rounded-xl border border-[#d8dfd3]">
                 <MapPin className="w-8 h-8 text-[#267655] mb-4" />
                 <h3 className="text-xl font-bold mb-2 text-[#123d2c]">Bulk Waste Proximity</h3>
                 <p className="text-sm text-[#5d6e63] leading-relaxed">
-                  Located within reach of extensive bulk waste generators across South Delhi, including major institutional kitchens,
-                  Army canteens, residential welfare associations, and catering clusters.
+                  South Delhi has a dense population, and the organic waste required for the CBG plant can be collected
+                  within a 15 km radius. Bulk waste generators include Army canteens, hotels, restaurants, hospital kitchens,
+                  vegetable and flower wholesale markets, weekly and daily markets, and gaushalas.
                 </p>
               </div>
               <div className="bg-white p-7 rounded-xl border border-[#d8dfd3]">
@@ -217,7 +218,7 @@ export default function ProjectPage() {
                 <tr>
                   <td>Design CBG Output Capacity</td>
                   <td>
-                    <strong>3 TPD CBG</strong>
+                    <strong>4 TPD CBG</strong>
                   </td>
                 </tr>
                 <tr>

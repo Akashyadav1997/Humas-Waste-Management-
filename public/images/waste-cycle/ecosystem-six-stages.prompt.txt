@@ -1,0 +1,5 @@
+Tool: built-in image_gen.imagegen
+Output: ecosystem-six-stages.webp
+Purpose: Educational concept artwork, not documentary photography.
+Final prompt:
+Edit this existing architectural ecosystem image. Remove ONLY the standalone dark tablet/reporting kiosk and its pedestal on the left side near the path, replacing it naturally with low foliage and the continuation of the garden. Preserve the house, three bins, sorting shed and collection truck, two digesters, generator, compost bay, farmer and fields, all positions, textures, light, composition, cream background, dimensions and style exactly. No new text or objects. The cycle has six physical stages; reporting is not a standalone station.

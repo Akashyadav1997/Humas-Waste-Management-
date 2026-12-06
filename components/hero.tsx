@@ -19,7 +19,11 @@ export function Hero() {
             the end.<br />
             <em>{site.hero.headlineItalic}</em>
           </h1>
-          <p className="hero-lede">{site.hero.lede}</p>
+          <div className="hero-mission">
+            {site.hero.mission.map((paragraph) => (
+              <p className="hero-lede" key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
           <div className="hero-ctas">
             <Link href={site.hero.primaryCta.href} className="button">
               {site.hero.primaryCta.label}{" "}

@@ -33,12 +33,12 @@ export function SegregationDemo() {
         <div className="cycle-scan-result" role="status" aria-live="polite" aria-atomic="true">{scanning ? <><ScanLine size={17} />Classifying example…</> : <><Check size={17} />{example.name}<strong>{example.category}</strong></>}</div>
       </div>
       <div className="cycle-bins">
-        {examples.map(({ category, color }, index) => {
+        {examples.map(({ color }, index) => {
           const Icon = [Leaf, Recycle, TriangleAlert][index];
           return <div key={color} className={`cycle-bin-wrap ${color} ${selected === index && !scanning ? "is-selected" : ""}`}>
             <div className="cycle-bin-path" aria-hidden="true" />
             <div className="cycle-bin"><div className="cycle-bin-lid" /><Icon size={30} strokeWidth={1.25} aria-hidden="true" /><strong>{["Wet", "Dry", "Hazardous"][index]}</strong><span>{["Organic", "Recyclable", "Special handling"][index]}</span><i className="cycle-bin-wheel" /></div>
-            <span className="cycle-bin-match">{selected === index && !scanning ? <><Check size={13} /> Matched</> : category.split(" /")[0]}</span>
+            <span className="cycle-bin-match">{selected === index && !scanning ? <><Check size={13} /> Matched</> : ["To digestion", "Own route", "Special route"][index]}</span>
           </div>;
         })}
       </div>

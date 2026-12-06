@@ -15,10 +15,10 @@ export const site = {
   metadata: {
     title: "Humus Waste & Energy Management | Proposed Bioenergy Initiative",
     description:
-      "Humus Waste & Energy Management proposes to transform segregated organic waste into renewable biogas and organic fertilizers in Ghitorni, New Delhi.",
+      "Humus Waste & Energy Management proposes to transform segregated organic waste into renewable biogas and organic fertilizers in New Delhi.",
   },
   topline: {
-    badge: "PROPOSED RENEWABLE-ENERGY INITIATIVE / GHITORNI, NEW DELHI",
+    badge: "PROPOSED RENEWABLE-ENERGY INITIATIVE / NEW DELHI",
     tagline: "CIRCULAR BY DESIGN",
   },
   navigationCta: {
@@ -30,14 +30,18 @@ export const site = {
     { label: "About", href: "/about" },
     { label: "Our Project", href: "/project" },
     { label: "The Waste Cycle", href: "/waste-cycle" },
-    { label: "Partners", href: "/partners" },
+    { label: "Digital Infrastructure", href: "/digital-infrastructure" },
     { label: "Contact", href: "/contact" },
   ],
   hero: {
     eyebrow: "A CIRCULAR FUTURE STARTS HERE",
     headline: "Waste is not the end.",
     headlineItalic: "It's the beginning.",
-    lede: "Renewing waste for clean energy. Our proposed New Delhi initiative aims to transform segregated organic waste into renewable biogas and organic fertilizers.",
+    mission: [
+      "Our mission is to build a compressed biogas (CBG) plant using kitchen and organic waste, and to make compost from fermented organic manure (FOM). This will help reduce our carbon footprint and the country’s dependence on fossil fuels.",
+      "The compost will help farmers move towards organic farming and reduce their dependence on chemical fertilizers.",
+      "To keep the CBG plant running without interruption, our objective is to secure well-segregated kitchen and organic waste from the region. We will provide digital, technical, and practical support to non-profit organizations’ awareness programmes, helping them teach everyday waste segregation practices.",
+    ],
     primaryCta: { label: "Explore our project", href: "/project" },
     secondaryCta: { label: "How it works", href: "/process" },
     floatingPill: "GROWTH BEGINS WITH CHANGE",
@@ -56,7 +60,7 @@ export const site = {
   metrics: [
     {
       label: "PROPOSED CBG OUTPUT",
-      value: "3 TPD",
+      value: "4 TPD",
       note: "Target production capacity*",
       annotation: "Proposed compressed biogas production capacity",
     },
@@ -64,7 +68,7 @@ export const site = {
       label: "INDICATIVE SITE REQUIREMENT",
       value: "4 acres",
       note: "Proposed concept*",
-      annotation: "Land area described in the Ghitorni proposal",
+      annotation: "Land area described in the New Delhi proposal",
     },
     {
       label: "FEEDSTOCK COLLECTION PLAN",
@@ -95,7 +99,9 @@ export const site = {
     title: "Energy for India.",
     titleItalic: "Goodness for the earth.",
     description:
-      "Our vision is to build a biogas plant that turns kitchen waste into clean energy, and the plant’s fermented organic manure (FOM) into compost and vermicompost. One circular approach to power our communities and nourish our farms.",
+      "Our vision is to build a biogas plant that turns kitchen waste into clean energy. We will help society understand the potential of kitchen waste by creating and providing digital infrastructure for online learning programmes, an AI module, and an app.",
+    workforce: "These digital platforms will support both the public and the workforce involved in waste collection and segregation.",
+    digitalInitiative: "We will provide games and an AI model for online learning and training, helping people segregate waste and overcome everyday segregation challenges.",
     outcomes: [
       {
         title: "A more energy-independent India",
@@ -180,11 +186,11 @@ export const site = {
     eyebrow: "THE PROPOSED PROJECT",
     title: "Rooted in New Delhi. Built for a cleaner future.",
     description:
-      "Planned for Ghitorni, New Delhi, the proposed compressed biogas facility aims to transform segregated organic waste into renewable gas while recovering valuable organic manure from digestate.",
+      "Planned for New Delhi, the proposed compressed biogas facility aims to transform segregated organic waste into renewable gas while recovering valuable organic manure from digestate.",
     facts: [
-      { label: "Location", value: "Ghitorni, New Delhi" },
+      { label: "Location", value: "New Delhi" },
       { label: "Technology", value: "Mesophilic anaerobic digestion and two-stage membrane gas upgrading" },
-      { label: "Target Output", value: "3 TPD CBG" },
+      { label: "Target Output", value: "4 TPD CBG" },
       { label: "Indicative Land", value: "Approx. 4 acres" },
       { label: "Offtake Framework", value: "Proposed bilateral offtake agreements with gas distribution companies (not signed)" },
       { label: "Project Status", value: "Proposed; subject to feasibility, approvals, and commercial agreements" },
@@ -236,7 +242,7 @@ export const site = {
     ],
   },
   technicalSpecs: {
-    site: "Approx. 4 acres in Ghitorni, New Delhi",
+    site: "Approx. 4 acres in New Delhi",
     collectionRadius: "Within 15 km radius to optimize transportation logistics and time",
     segregation: "2nd stage segregation (manual sorting + metal detector)",
     preparation: "Waste shredder and vertical agitator mixing tank to maintain optimum C:N ratio",

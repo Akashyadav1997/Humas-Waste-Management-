@@ -1,0 +1,919 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "route": "/",
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 0,
+      "previews": 0,
+      "navOverflow": false
+    },
+    {
+      "route": "/about",
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 0,
+      "previews": 0,
+      "navOverflow": false
+    },
+    {
+      "route": "/project",
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 0,
+      "previews": 0,
+      "navOverflow": false
+    },
+    {
+      "route": "/process",
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 0,
+      "previews": 0,
+      "navOverflow": false
+    },
+    {
+      "route": "/partners",
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 0,
+      "previews": 0,
+      "navOverflow": false
+    },
+    {
+      "route": "/digital-infrastructure",
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 2,
+      "previews": 5,
+      "navOverflow": false
+    },
+    {
+      "route": "/digital-infrastructure",
+      "viewport": 1051,
+      "documentWidth": 1051,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 2,
+      "previews": 5,
+      "navOverflow": false
+    },
+    {
+      "route": "/digital-infrastructure",
+      "viewport": 1050,
+      "documentWidth": 1050,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 2,
+      "previews": 5,
+      "navOverflow": false
+    },
+    {
+      "route": "/digital-infrastructure",
+      "viewport": 1024,
+      "documentWidth": 1024,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 2,
+      "previews": 5,
+      "navOverflow": false
+    },
+    {
+      "route": "/digital-infrastructure",
+      "viewport": 900,
+      "documentWidth": 900,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 2,
+      "previews": 5,
+      "navOverflow": false
+    },
+    {
+      "route": "/digital-infrastructure",
+      "viewport": 769,
+      "documentWidth": 769,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 2,
+      "previews": 5,
+      "navOverflow": false
+    },
+    {
+      "route": "/digital-infrastructure",
+      "viewport": 768,
+      "documentWidth": 768,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 2,
+      "previews": 5,
+      "navOverflow": false
+    },
+    {
+      "route": "/",
+      "viewport": 390,
+      "documentWidth": 390,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 0,
+      "previews": 0,
+      "navOverflow": false
+    },
+    {
+      "route": "/about",
+      "viewport": 390,
+      "documentWidth": 390,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 0,
+      "previews": 0,
+      "navOverflow": false
+    },
+    {
+      "route": "/project",
+      "viewport": 390,
+      "documentWidth": 390,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 0,
+      "previews": 0,
+      "navOverflow": false
+    },
+    {
+      "route": "/process",
+      "viewport": 390,
+      "documentWidth": 390,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 0,
+      "previews": 0,
+      "navOverflow": false
+    },
+    {
+      "route": "/partners",
+      "viewport": 390,
+      "documentWidth": 390,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 0,
+      "previews": 0,
+      "navOverflow": false
+    },
+    {
+      "route": "/digital-infrastructure",
+      "viewport": 390,
+      "documentWidth": 390,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 2,
+      "previews": 5,
+      "navOverflow": false
+    },
+    {
+      "route": "/",
+      "viewport": 320,
+      "documentWidth": 320,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 0,
+      "previews": 0,
+      "navOverflow": false
+    },
+    {
+      "route": "/about",
+      "viewport": 320,
+      "documentWidth": 320,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 0,
+      "previews": 0,
+      "navOverflow": false
+    },
+    {
+      "route": "/project",
+      "viewport": 320,
+      "documentWidth": 320,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 0,
+      "previews": 0,
+      "navOverflow": false
+    },
+    {
+      "route": "/process",
+      "viewport": 320,
+      "documentWidth": 320,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 0,
+      "previews": 0,
+      "navOverflow": false
+    },
+    {
+      "route": "/partners",
+      "viewport": 320,
+      "documentWidth": 320,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 0,
+      "previews": 0,
+      "navOverflow": false
+    },
+    {
+      "route": "/digital-infrastructure",
+      "viewport": 320,
+      "documentWidth": 320,
+      "h1Count": 1,
+      "imageFailures": [],
+      "brokenAnchors": [],
+      "staleCopy": false,
+      "navigation": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Our Project",
+          "href": "/project"
+        },
+        {
+          "text": "The Waste Cycle",
+          "href": "/waste-cycle"
+        },
+        {
+          "text": "Digital Infrastructure",
+          "href": "/digital-infrastructure"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "gameLinks": 2,
+      "previews": 5,
+      "navOverflow": false
+    }
+  ],
+  "consoleErrors": [],
+  "mobileMenu": "Enter opens, Escape restores focus, navigation closes menu"
+}

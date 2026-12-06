@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, CheckCircle2, ShieldCheck, Sprout } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "About Us",
@@ -32,7 +32,7 @@ export default function AboutPage() {
           <div className="simple-columns">
             <div>
               <div className="micro text-[#267655] mb-3">OUR FOUNDING OBJECTIVE</div>
-              <h2 id="about-vision">Supporting India&apos;s agricultural future.</h2>
+              <h2 id="about-vision">Supporting society to achieve national energy and sustainability goals.</h2>
               <p>
                 Humus Waste &amp; Energy Management (HW&amp;EM) was established with a clear, transformative purpose:
                 to convert urban organic waste into renewable clean energy, and actively support our farmers and our
@@ -44,10 +44,8 @@ export default function AboutPage() {
                 Biogas (CBG) and organic compost.
               </p>
               <p>
-                In urban centers like New Delhi, organic waste constitutes over 50% of the total municipal waste stream.
-                When dumped into overflowing landfills, it decomposes anaerobically without containment, releasing potent
-                methane into the atmosphere. Our proposed Ghitorni initiative treats this material not as a disposal burden,
-                but as a vital feedstock for clean fuel and living soil.
+                We will support municipal corporations by developing online games and an AI model to improve
+                waste segregation practices among the public.
               </p>
             </div>
             <div className="relative h-[500px] rounded-[22px] overflow-hidden shadow-lg bg-[#1a382b]">
@@ -65,11 +63,11 @@ export default function AboutPage() {
             </div>
           </div>
 
-          {/* Three Bioeconomy Pillars */}
+          {/* Four Bioeconomy Pillars */}
           <div className="mt-24">
-            <div className="micro text-[#267655] mb-2">THREE PILLARS OF OUR APPROACH</div>
+            <div className="micro text-[#267655] mb-2">FOUR PILLARS OF OUR APPROACH</div>
             <h2 className="text-3xl lg:text-4xl">Built on circular bioeconomy principles.</h2>
-            <div className="info-grid">
+            <div className="info-grid about-pillars">
               <div className="info-tile">
                 <span className="micro">01 / RESOURCE RECOVERY</span>
                 <h3>Divert from Landfills</h3>
@@ -93,6 +91,12 @@ export default function AboutPage() {
                   Process post-digestion slurry into Solid Organic Fertilizer (SOF) and Liquid Fermented Organic Manure
                   (LFOM), restoring microbial vitality to depleted agricultural soil.
                 </p>
+              </div>
+              <div className="info-tile">
+                <span className="micro">04 / DIGITAL INITIATIVE</span>
+                <h3>Digital Initiative</h3>
+                <p>Developing an online game and an AI model to help society perform waste segregation.</p>
+                <Link href="/digital-infrastructure" className="digital-inline-link">Explore digital infrastructure</Link>
               </div>
             </div>
           </div>
@@ -153,31 +157,9 @@ export default function AboutPage() {
               <h2 className="text-2xl md:text-3xl mb-4">Integrity and factual transparency.</h2>
               <p className="text-sm md:text-base text-[#5d6e63] leading-relaxed mb-6">
                 HW&amp;EM operates with strict adherence to environmental planning ethics. We distinguish clearly between
-                our engineered planning targets and operational realities:
+                our engineered planning targets and operational realities.
               </p>
-              <ul className="space-y-4">
-                <li className="flex items-start gap-3 text-sm text-[#1e3026]">
-                  <CheckCircle2 className="w-5 h-5 text-[#267655] flex-shrink-0 mt-0.5" />
-                  <span>
-                    <strong>Proposed Project Status:</strong> The Ghitorni facility is currently in the pre-development and
-                    statutory planning phase. It is not currently operational.
-                  </span>
-                </li>
-                <li className="flex items-start gap-3 text-sm text-[#1e3026]">
-                  <ShieldCheck className="w-5 h-5 text-[#267655] flex-shrink-0 mt-0.5" />
-                  <span>
-                    <strong>Proposed Commercial Offtake:</strong> Offtake arrangements with gas distribution companies
-                    are under commercial and regulatory evaluation as proposed bilateral agreements; no binding agreement has been signed.
-                  </span>
-                </li>
-                <li className="flex items-start gap-3 text-sm text-[#1e3026]">
-                  <Sprout className="w-5 h-5 text-[#267655] flex-shrink-0 mt-0.5" />
-                  <span>
-                    <strong>Science-Based Sourcing:</strong> Feedstock plans are restricted to verified segregated organic streams
-                    within 15 km to ensure net-negative lifecycle emissions.
-                  </span>
-                </li>
-              </ul>
+
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link href="/project" className="button">
                   Explore proposed specifications <ArrowUpRight className="page-arrow" />

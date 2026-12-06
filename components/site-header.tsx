@@ -32,7 +32,7 @@ export function SiteHeader() {
         setOpen(false);
       }
     }
-    const desktop = window.matchMedia("(min-width: 769px)");
+    const desktop = window.matchMedia("(min-width: 1051px)");
     function onResize() {
       if (desktop.matches) setOpen(false);
     }

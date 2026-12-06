@@ -198,6 +198,7 @@ img {
 }
 
 .nav-links a {
+  white-space: nowrap;
   position: relative;
   padding-block: 8px;
   color: var(--ink);
@@ -317,6 +318,18 @@ img {
   padding-right: 8%;
   position: relative;
   z-index: 2;
+}
+
+.hero-mission .hero-lede + .hero-lede {
+  margin-top: 14px;
+}
+
+.digital-inline-link {
+  display: inline-block;
+  margin-top: 18px;
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 .eyebrow {
@@ -1078,7 +1091,7 @@ img {
   font-style: italic;
 }
 
-/* Proposed Ghitorni Project Section */
+/* Proposed New Delhi Project Section */
 .project {
   background: #eeefe6;
 }
@@ -1367,6 +1380,10 @@ img {
   margin-top: 40px;
 }
 
+.about-pillars {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .info-tile {
   background: #ffffff;
   padding: 34px;
@@ -1554,17 +1571,7 @@ img {
   }
 }
 
-@media (max-width: 768px) {
-  .container {
-    width: calc(100% - 36px);
-  }
-  .topline .container {
-    justify-content: center;
-    text-align: center;
-  }
-  .topline span:last-child {
-    display: none;
-  }
+@media (max-width: 1050px) {
   .nav-inner {
     height: 72px;
   }
@@ -1619,6 +1626,27 @@ img {
     background: var(--forest);
   }
 
+}
+
+@media (max-width: 768px) {
+  .specs-table {
+    table-layout: fixed;
+    overflow-wrap: anywhere;
+  }
+  .specs-table th,
+  .specs-table td {
+    padding: 14px 12px;
+  }
+  .container {
+    width: calc(100% - 36px);
+  }
+  .topline .container {
+    justify-content: center;
+    text-align: center;
+  }
+  .topline span:last-child {
+    display: none;
+  }
   /* Hero Mobile */
   .hero {
     padding: 44px 0 60px;

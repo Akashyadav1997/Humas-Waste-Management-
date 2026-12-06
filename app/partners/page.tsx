@@ -7,7 +7,7 @@ import { site } from "@/content/site";
 export const metadata: Metadata = {
   title: "Partnerships",
   description:
-    "Explore feedstock partnership opportunities for bulk waste generators within a 15 km radius of the proposed Ghitorni bioenergy facility.",
+    "Explore feedstock partnership opportunities for bulk waste generators within a 15 km radius of the proposed New Delhi bioenergy facility.",
 };
 
 const partnerIcons = [
@@ -31,7 +31,7 @@ export default function PartnersPage() {
           </h1>
           <p>
             We are preparing feedstock partnerships with bulk organic waste generators within a 15 km radius
-            of Ghitorni to ensure reliable, clean inputs for the proposed bioenergy facility.
+            of New Delhi to ensure reliable, clean inputs for the proposed bioenergy facility.
           </p>
         </div>
       </section>
@@ -43,12 +43,12 @@ export default function PartnersPage() {
               <div className="micro text-[#267655] mb-2">SOURCING PHILOSOPHY</div>
               <h2 id="partners-overview">Why local partnerships matter.</h2>
               <p>
-                A continuous 3 TPD compressed biogas facility requires a steady, high-quality stream of segregated
+                A continuous 4 TPD compressed biogas facility requires a steady, high-quality stream of segregated
                 biodegradable feedstock. By partnering directly with bulk waste generators, we can ensure waste is sorted
                 at source, preserving its organic energy value while diverting tons of discard away from overflowing landfills.
               </p>
               <p>
-                Our collection strategy limits procurement to a <strong>15 km radius</strong> around Ghitorni, New Delhi.
+                Our collection strategy limits procurement to a <strong>15 km radius</strong> around New Delhi.
                 This regional focus achieves three critical operational advantages:
               </p>
               <ul className="space-y-3 mt-4 text-sm text-[#1e3026]">
@@ -86,7 +86,7 @@ export default function PartnersPage() {
             <div className="micro text-[#267655] mb-2">ELIGIBLE GENERATOR CATEGORIES</div>
             <h2 className="text-3xl lg:text-4xl">Potential Feedstock Partners</h2>
             <p className="text-sm text-[#5d6e63] mt-2 mb-8 max-w-2xl">
-              As outlined in the Ghitorni project feasibility study, the following bulk waste generators are
+              As outlined in the New Delhi project feasibility study, the following bulk waste generators are
               suitable for structured long-term feedstock supply agreements:
             </p>
 
@@ -147,9 +147,9 @@ export default function PartnersPage() {
 
           {/* Contact Verification Callout */}
           <div className="contact-panel mt-16 max-w-full">
-            <div className="flex items-start gap-4">
+            <div className="flex flex-col sm:flex-row items-start gap-4">
               <ShieldAlert className="w-6 h-6 text-[#267655] flex-shrink-0 mt-1" />
-              <div>
+              <div className="min-w-0">
                 <strong>Official Partner Onboarding &amp; Verification Notice</strong>
                 <p className="text-sm text-[#5d6e63] leading-relaxed mt-1">
                   Humus Waste &amp; Energy Management is currently finalizing corporate registration and formal communication
@@ -157,11 +157,11 @@ export default function PartnersPage() {
                   Prospective bulk generators may register exploratory interest via our contact page.
                 </p>
                 <div className="mt-6 flex flex-wrap gap-4">
-                  <Link href="/contact" className="button">
+                  <Link href="/contact" className="button max-w-full whitespace-normal!">
                     Register Exploratory Interest <ArrowUpRight className="page-arrow" />
                   </Link>
-                  <Link href="/project" className="button ghost">
-                    Review Ghitorni Facility Specs <ArrowUpRight className="page-arrow" />
+                  <Link href="/project" className="button ghost max-w-full whitespace-normal!">
+                    Review New Delhi Facility Specs <ArrowUpRight className="page-arrow" />
                   </Link>
                 </div>
               </div>

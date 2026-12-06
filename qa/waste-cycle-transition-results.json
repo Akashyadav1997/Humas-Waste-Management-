@@ -1,0 +1,68 @@
+{
+  "status": "passed",
+  "results": [
+    {
+      "boundary": 1,
+      "visibleCopy": [
+        "segregation"
+      ],
+      "active": "#kitchen-waste"
+    },
+    {
+      "boundary": 2,
+      "visibleCopy": [
+        "biogas"
+      ],
+      "active": "#segregation"
+    },
+    {
+      "boundary": 3,
+      "visibleCopy": [
+        "renewable-energy"
+      ],
+      "active": "#biogas"
+    },
+    {
+      "boundary": 4,
+      "visibleCopy": [
+        "organic-compost"
+      ],
+      "active": "#renewable-energy"
+    },
+    {
+      "boundary": 5,
+      "visibleCopy": [
+        "farmers"
+      ],
+      "active": "#organic-compost"
+    },
+    {
+      "boundary": 4,
+      "visibleCopy": [
+        "organic-compost"
+      ],
+      "active": "#renewable-energy"
+    },
+    {
+      "boundary": 3,
+      "visibleCopy": [
+        "renewable-energy"
+      ],
+      "active": "#biogas"
+    },
+    {
+      "boundary": 2,
+      "visibleCopy": [
+        "biogas"
+      ],
+      "active": "#segregation"
+    },
+    {
+      "boundary": 1,
+      "visibleCopy": [
+        "segregation"
+      ],
+      "active": "#kitchen-waste"
+    }
+  ]
+}

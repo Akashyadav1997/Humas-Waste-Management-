@@ -15,6 +15,8 @@ export function OurVision() {
             {vision.title} <em>{vision.titleItalic}</em>
           </h2>
           <p className="section-description">{vision.description}</p>
+          <p className="section-description">{vision.workforce}</p>
+          <p className="section-description">{vision.digitalInitiative}</p>
           <div className="vision-outcomes">
             {vision.outcomes.map((outcome, index) => {
               const Icon = outcomeIcons[index];
